@@ -422,9 +422,9 @@ window.ORBIT_DATA = {
    "常駐選單列的<br>Mac 工具箱"
   ],
   "h.lead": [
-   "启动器、窗口管理、剪贴板历史、截图录屏、应用卸载、垃圾清理……平时要分别装的十几款工具，Orbit 放进了一个菜单栏图标。17 个模块，每个都能单独关掉，关掉的就不占资源。",
-   "A launcher, window manager, clipboard history, screenshots and recording, an uninstaller, a cleaner… the dozen-odd tools you’d normally install one by one, behind a single menu bar icon. 17 modules, each one can be switched off, and a module that’s off uses nothing.",
-   "啟動器、視窗管理、剪貼簿歷史、截圖錄屏、應用解除安裝、垃圾清理……平時要分別裝的十幾款工具，Orbit 放進了一個選單列圖示。17 個模組，每個都能單獨關掉，關掉的就不佔資源。"
+   "启动器、窗口管理、剪贴板历史、截图录屏、应用卸载、垃圾清理……平时要分别装的十几款工具，Orbit 放进了一个菜单栏图标。18 个模块，每个都能单独关掉，关掉的就不占资源。",
+   "A launcher, window manager, clipboard history, screenshots and recording, an uninstaller, a cleaner… the dozen-odd tools you’d normally install one by one, behind a single menu bar icon. 18 modules, each one can be switched off, and a module that’s off uses nothing.",
+   "啟動器、視窗管理、剪貼簿歷史、截圖錄屏、應用解除安裝、垃圾清理……平時要分別裝的十幾款工具，Orbit 放進了一個選單列圖示。18 個模組，每個都能單獨關掉，關掉的就不佔資源。"
   ],
   "h.ver": [
    "版本",
@@ -802,9 +802,9 @@ window.ORBIT_DATA = {
    "已貼到桌面"
   ],
   "h.mods.t": [
-   "17 个模块，分成四组",
-   "17 modules in four groups",
-   "17 個模組，分成四組"
+   "18 个模块，分成四组",
+   "18 modules in four groups",
+   "18 個模組，分成四組"
   ],
   "h.mods.d": [
    "每个模块单独启停，停用的不注册快捷键，也不在后台运行。所有快捷键都能在控制中心的「快捷键」页修改。",
@@ -1526,6 +1526,31 @@ window.ORBIT_DATA = {
    "Done",
    "完成"
   ],
+  "d.snippets.doc": [
+   "新邮件",
+   "New Message",
+   "新郵件"
+  ],
+  "d.snippets.type": [
+   ";addr",
+   ";addr",
+   ";addr"
+  ],
+  "d.snippets.out1": [
+   "上海市徐汇区漕溪北路 88 号",
+   "88 Market Street, San Francisco",
+   "上海市徐匯區漕溪北路 88 號"
+  ],
+  "d.snippets.out2": [
+   "2026 年 12 月 2 日",
+   "December 2, 2026",
+   "2026 年 12 月 2 日"
+  ],
+  "d.snippets.tip": [
+   "文本片段 · 公司地址",
+   "Snippets · Office address",
+   "文字片段 · 公司地址"
+  ],
   "d.tweaks.t1": [
    "自动隐藏程序坞",
    "Automatically hide the Dock",
@@ -1778,6 +1803,74 @@ window.ORBIT_DATA = {
     "密码管理器里复制的内容不会被记录，也可以在设置里指定要忽略的 App。历史只保存在本机。",
     "Anything copied from a password manager is never recorded, and you can add other apps to ignore in the settings. History stays on your Mac.",
     "密碼管理器裡複製的內容不會被記錄，也可以在設定裡指定要忽略的 App。歷史只儲存在本機。"
+   ]
+  },
+  {
+   "id": "snippets",
+   "cat": 0,
+   "key": "",
+   "alt": "TextExpander",
+   "name": [
+    "文本片段",
+    "Snippets",
+    "文字片段"
+   ],
+   "what": [
+    "保存常用文本，输入关键词自动展开。",
+    "Save text you type often and expand it from a short keyword.",
+    "儲存常用文字，輸入關鍵詞自動展開。"
+   ],
+   "tagline": [
+    "地址、签名、常用回复存成片段，输入几个字母就自动换成整段内容。",
+    "Store addresses, signatures and canned replies as snippets, and a few letters turn into the whole text.",
+    "地址、簽名、常用回覆存成片段，輸入幾個字母就自動換成整段內容。"
+   ],
+   "steps": [
+    [
+     "在设置里新建集合和片段：写好内容，再给它起一个关键词，比如「;addr」。",
+     "Create a collection and a snippet in the settings: write the text and give it a keyword such as “;addr”.",
+     "在設定裡新建集合和片段：寫好內容，再給它起一個關鍵詞，比如「;addr」。"
+    ],
+    [
+     "打开「输入关键词自动展开」。之后在任意 App 里输入关键词，它会立刻被替换成片段内容。",
+     "Turn on Expand Keywords Automatically. From then on, typing the keyword in any app replaces it with the snippet.",
+     "開啟「輸入關鍵詞自動展開」。之後在任意 App 裡輸入關鍵詞，它會立刻被替換成片段內容。"
+    ],
+    [
+     "内容里可以插入日期、时间、剪贴板内容、随机 UUID，或嵌入另一个片段；「光标位置」决定展开后光标停在哪里。",
+     "Snippets can include the date, the time, the clipboard, a random UUID or another snippet, and a cursor marker sets where the cursor ends up.",
+     "內容裡可以插入日期、時間、剪貼簿內容、隨機 UUID，或嵌入另一個片段；「游標位置」決定展開後游標停在哪裡。"
+    ],
+    [
+     "不想记关键词？给「显示文本片段」绑一个快捷键，搜索后回车粘贴。",
+     "Don't want to remember keywords? Bind a shortcut to Show Snippets, search, and press Return to paste.",
+     "不想記關鍵詞？給「顯示文字片段」綁一個快速鍵，搜尋後回車貼上。"
+    ],
+    [
+     "在终端、游戏这类 App 里可以关掉自动展开。用过 Alfred 的话，可以直接导入它的片段。",
+     "You can turn expansion off in apps such as Terminal or games. If you used Alfred, you can import its snippets directly.",
+     "在終端機、遊戲這類 App 裡可以關掉自動展開。用過 Alfred 的話，可以直接匯入它的片段。"
+    ],
+    [
+     "自动展开需要「辅助功能」权限；密码框里的输入系统不会提供，也不会被读取。",
+     "Automatic expansion needs the Accessibility permission. Password fields are never visible to it.",
+     "自動展開需要「輔助使用」權限；密碼框裡的輸入系統不會提供，也不會被讀取。"
+    ]
+   ],
+   "before": [
+    "同一段地址、同一句回复，每次都重新打一遍，或者翻出备忘录复制过来。",
+    "Typing the same address or reply again and again, or digging it out of a note to copy it.",
+    "同一段地址、同一句回覆，每次都重新打一遍，或者翻出備忘錄複製過來。"
+   ],
+   "after": [
+    "输入「;addr」，整段地址就出现在光标处，日期这类内容还会自动填好。",
+    "Type “;addr” and the full address appears at the cursor, with things like today's date already filled in.",
+    "輸入「;addr」，整段地址就出現在游標處，日期這類內容還會自動填好。"
+   ],
+   "tip": [
+    "给集合设置关键词前缀，比如「!!」，就不会在正常打字时误触发。",
+    "Give a collection a keyword prefix such as “!!” so normal typing never triggers it by accident.",
+    "給集合設定關鍵詞字首，比如「!!」，就不會在正常打字時誤觸發。"
    ]
   },
   {

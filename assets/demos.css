@@ -150,6 +150,20 @@
 @keyframes hk-max { 0%, 63% { opacity: 0; } 66%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
 
 /* ============ 剪贴板 ============ */
+/* 文本片段：输入关键词 → 关键词消失、整段内容出现，右下角提示展开了哪个片段 */
+.stage .sn-doc { left: 12%; top: 8%; width: 70%; height: 62%; }
+.stage .sn-line { position: relative; margin: .7em .9em; min-height: 2.6em; font-size: .9em; }
+.stage .sn-kw { display: inline-flex; align-items: center; animation: sn-kw var(--T) infinite; animation-delay: calc(0s - var(--T)); }
+.stage .sn-kw .typed { animation-name: sn-type; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.stage .sn-kw .caret { margin-left: .1em; }
+@keyframes sn-type { 0%, 12% { width: 0; } 34%, 100% { width: calc(var(--n, 2) * 1ch); } }
+@keyframes sn-kw { 0%, 44% { opacity: 1; } 46%, 97% { opacity: 0; } 100% { opacity: 1; } }
+.stage .sn-out { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; gap: .35em; color: var(--acc); font-weight: 500; opacity: 0; animation: sn-out var(--T) infinite; animation-delay: calc(0s - var(--T)); }
+@keyframes sn-out { 0%, 45% { opacity: 0; transform: translateY(.2em); } 50%, 93% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.stage .sn-tip { right: 6%; bottom: 8%; display: flex; align-items: center; gap: .5em; padding: .5em .9em; border-radius: .8em; font-size: .85em; opacity: 0; animation: sn-tip var(--T) infinite; animation-delay: calc(0s - var(--T)); z-index: 3; }
+.stage .sn-ic { width: .8em; height: .8em; border-radius: .2em; background: #30b0c7; flex: none; }
+@keyframes sn-tip { 0%, 46% { opacity: 0; transform: translateY(.6em); } 52%, 80% { opacity: 1; transform: none; } 88%, 100% { opacity: 0; transform: translateY(.6em); } }
+
 .stage .cb-doc { left: 16%; top: 8%; width: 68%; height: 52%; }
 .stage .cb-doc .ln.pasted { margin: .6em .9em; height: auto; background: none; font-size: .9em; color: var(--acc); font-weight: 500; animation: cb-paste var(--T) infinite; animation-delay: calc(0s - var(--T)); }
 @keyframes cb-paste { 0%, 74% { opacity: 0; } 80%, 93% { opacity: 1; } 100% { opacity: 0; } }

@@ -74,6 +74,18 @@
     '</div>' +
     '</div>';
 
+  // 文本片段：在邮件里输入关键词，关键词被替换成整段内容（地址 + 自动填好的日期）
+  DEMOS.snippets =
+    menubar('Mail') +
+    '<div class="desk">' +
+    '<div class="win sn-doc">' + tb('d.snippets.doc') +
+      '<div class="ln" style="width:42%"></div><div class="ln"></div>' +
+      '<div class="sn-line"><span class="sn-kw"><span class="typed" data-type data-i18n="d.snippets.type"></span><i class="caret"></i></span>' +
+        '<span class="sn-out"><span data-i18n="d.snippets.out1"></span><span data-i18n="d.snippets.out2"></span></span></div>' +
+    '</div>' +
+    '<div class="abs sn-tip glass"><i class="sn-ic"></i><span data-i18n="d.snippets.tip"></span></div>' +
+    '</div>';
+
   DEMOS.menubar =
     '<div class="mbd">' +
     '<div class="mb"><b>Notes</b><span class="sp"></span>' +

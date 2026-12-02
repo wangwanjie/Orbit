@@ -993,7 +993,7 @@
     var mods = O.data.modules;
     var html = '';
     for (var g = 0; g < cats.length; g++) {
-      // 截图与录制（3 个）和文件（3 个）合成中间一列，和效率（5 个）、系统（6 个）高度接近
+      // 截图与录制（3 个）和文件（3 个）合成中间一列，和效率（6 个）、系统（6 个）高度接近
       if (g === 1) {
         html += '<div class="stack">';
       }
