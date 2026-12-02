@@ -6,6 +6,37 @@
         <description>Orbit 更新</description>
         <language>zh-cn</language>
         <item>
+            <title>Orbit 1.0.8</title>
+            <pubDate>Wed, 02 Dec 2026 16:32:46 GMT</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>新功能</h3>
+<ul>
+<li>新增“文本片段”模块：按集合保存常用文本，在任意 App 中输入关键词自动展开（集合可设置关键词前缀 / 后缀，可排除指定 App）；支持日期、时间、剪贴板、光标位置、随机 UUID、嵌入其他片段等动态占位符；也可以用快捷键打开浏览面板，搜索后回车粘贴。自动展开默认关闭，需要辅助功能权限</li>
+<li>从 Alfred 迁移：</li>
+<li>文本片段：导入本机 Alfred 的片段集合（含关键词前后缀、自动展开设置、富文本），也可以导入 <code>.alfredsnippets</code> 文件</li>
+<li>剪贴板：导入 Alfred 的剪贴板历史（文本、图片、文件），只导入符合当前保留策略的记录</li>
+<li>启动器：导入 Alfred 的自定义网页搜索（含空格转 +、默认回退搜索）</li>
+<li>重复导入只会更新，不会产生重复项</li>
+<li>在线修复：严重问题可以在不发布新版本的情况下快速修复（仅 Apple 芯片版本）。修复包经过签名校验，只从 Orbit 自己的服务器下载</li>
+</ul>
+<h3>安全</h3>
+<ul>
+<li>导入 <code>.alfredsnippets</code> 文件时，先检查解压后的大小和条目数，并跳过压缩包里的符号链接；从文件导入的片段默认不自动展开</li>
+<li>片段展开时临时写入的剪贴板内容带有“临时内容”标记，其他剪贴板工具不会记录；展开后如果剪贴板已被你重新复制，不再用旧内容覆盖</li>
+<li>导入的网页搜索不接受 <code>file:</code> 地址；日期占位符的偏移量过大时原样保留，不会导致程序退出</li>
+</ul>
+<h3>优化</h3>
+<ul>
+<li>导入几千条剪贴板历史时按批写入，速度明显加快，导入期间剪贴板面板和片段展开不再卡顿</li>
+<li>关键词很多时，自动展开的匹配和浏览面板的搜索都保持流畅；片段较多的集合在设置页只列出前 50 个，可以点“显示全部”</li>
+<li>读取 Alfred 片段、解压分享文件改在后台进行</li>
+<li>文本片段单独存储（每个片段一个文件），修改片段或切换设置只写入有变化的部分；片段也参与“配置备份与同步”</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/wangwanjie/Orbit/releases/download/v1.0.8/Orbit_v1.0.8_9_arm64.dmg" length="8665739" type="application/octet-stream" sparkle:edSignature="tXPrnk+emOcg1LYy8Fore8j1+3kqwUHK4649U8Bb10LtRyOO64R6BHCL+X3SFvPcyWD45Tc1xQeXTZjr9i1uAg=="/>
+        </item>
+        <item>
             <title>Orbit 1.0.7</title>
             <pubDate>Mon, 23 Nov 2026 08:06:25 GMT</pubDate>
             <sparkle:version>8</sparkle:version>
