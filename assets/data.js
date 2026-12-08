@@ -2436,9 +2436,9 @@ window.ORBIT_DATA = {
      "個人資料預設保留，不會被勾選；需要時自己勾上。"
     ],
     [
-     "确认后卸载，可以一次选多个应用。结果记进「操作记录」。",
-     "Confirm to uninstall; you can select several apps at once. The result goes into the History page.",
-     "確認後解除安裝，可以一次選多個應用。結果記進「操作記錄」。"
+     "确认后卸载，可以一次选多个应用。正在运行的应用在列表里标为「运行中」，卸载前会先退出它，连同它留在后台的辅助进程。结果记进「操作记录」。",
+     "Confirm to uninstall; you can select several apps at once. Running apps are marked Running in the list and are quit first, along with helper processes they leave in the background. The result goes into the History page.",
+     "確認後解除安裝，可以一次選多個應用。正在執行的應用在列表裡標為「執行中」，解除安裝前會先退出它，連同它留在背景的輔助程序。結果記進「操作記錄」。"
     ],
     [
      "「孤立残留扫描」能找出已卸载应用遗留的文件。",
@@ -2495,6 +2495,11 @@ window.ORBIT_DATA = {
      "展開每一項確認內容。快取會直接刪除，你自己的檔案會移到垃圾桶。"
     ],
     [
+     "相关应用正在运行的项目会提前标出。清理时可以让 Orbit 先关闭这些应用，也可以跳过这些项目。",
+     "Items whose app is still running are marked ahead of time. When you clean, Orbit can quit those apps first, or you can skip those items.",
+     "相關應用正在執行的項目會提前標出。清理時可以讓 Orbit 先關閉這些應用，也可以跳過這些項目。"
+    ],
+    [
      "清理完成后，在「操作记录」里可以看到逐项结果和释放的空间。",
      "When it's done, the History page shows each result and how much space was freed.",
      "清理完成後，在「操作記錄」裡可以看到逐項結果和釋放的空間。"
@@ -2544,9 +2549,9 @@ window.ORBIT_DATA = {
      "勾選要清除的內容：歷史記錄、下載記錄、Cookie、站點資料，以及最近使用的項目和剪貼簿。"
     ],
     [
-     "先预览，确认后再清除。结果记进「操作记录」。",
-     "Preview first, then clear. The result goes into the History page.",
-     "先預覽，確認後再清除。結果記進「操作記錄」。"
+     "先预览，确认后再清除。浏览器还开着时，可以让 Orbit 先退出它再清理。结果记进「操作记录」。",
+     "Preview first, then clear. If a browser is still open, Orbit can quit it before clearing. The result goes into the History page.",
+     "先預覽，確認後再清除。瀏覽器還開著時，可以讓 Orbit 先退出它再清理。結果記進「操作記錄」。"
     ]
    ],
    "before": [
