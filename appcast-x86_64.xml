@@ -6,6 +6,36 @@
         <description>Orbit 更新</description>
         <language>zh-cn</language>
         <item>
+            <title>Orbit 1.1.0</title>
+            <pubDate>Tue, 08 Dec 2026 09:46:43 GMT</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>新功能</h3>
+<ul>
+<li>垃圾清理：相关应用正在运行的项目会提前标出（扫描后定时刷新），底部汇总已勾选项目中正在运行的应用；确认清理时可以选择“关闭并清理”（先正常退出，仍未退出的经你确认后再强制退出），也可以跳过这些项目</li>
+<li>应用卸载：列表和详情中标出“运行中”的应用，确认框里直接说明会先退出它们，按钮改为“退出并卸载”，不再二次询问；退出时一并结束 App 包内仍在后台运行的进程（XPC 服务、命令行工具等），强制退出仍需确认</li>
+<li>隐私清理：勾选的项目里有浏览器正在运行时，底部和确认框会提前说明，可以“退出浏览器并清理”，未退出的经你确认后再强制退出，也可以跳过</li>
+</ul>
+<h3>修复</h3>
+<ul>
+<li>退出 Xcode 后，它留在后台的 SourceKit、构建服务等进程不再让 Xcode 相关的清理项一直显示为“运行中”</li>
+<li>删除层级很深的目录（如 node_modules、DerivedData）时，不再因同时打开的文件过多而删除失败，目录大小统计也不再偏小</li>
+<li>英文界面中列举多个名称时使用英文逗号分隔</li>
+</ul>
+<h3>安全</h3>
+<ul>
+<li>卸载前结束 App 的后台进程时，会重新核对进程仍属于该 App，确认等待期间进程号被系统复用时不会误结束其他程序</li>
+</ul>
+<h3>优化</h3>
+<ul>
+<li>垃圾清理的删除改为逐级基于目录描述符并在靠近根的几层并行，几十万个小文件的目录删除明显加快；清理时进度文字显示正在处理的项目</li>
+<li>目录大小改用批量读取统计，卸载前重新统计大型 App 不再需要等待几十秒</li>
+<li>启动器的“清理 DerivedData”使用同样的并行删除</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/wangwanjie/Orbit/releases/download/v1.1.0/Orbit_v1.1.0_13_x86_64.dmg" length="9138378" type="application/octet-stream" sparkle:edSignature="DQA/Vw4Uji3aUhbDNzdVvI+KdQCDcfO36a/ZhyE+DUeVolr6+qqvFzzAHB8/Bc0AKtZGAVmiJhFmCW+wfVeHAg=="/>
+        </item>
+        <item>
             <title>Orbit 1.0.8</title>
             <pubDate>Wed, 02 Dec 2026 16:32:46 GMT</pubDate>
             <sparkle:version>9</sparkle:version>
