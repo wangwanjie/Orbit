@@ -76,6 +76,111 @@ window.ORBIT_DATA = {
    "Footer links",
    "頁尾連結"
   ],
+  "navPrivacy": [
+   "隐私政策",
+   "Privacy",
+   "隱私政策"
+  ],
+  "privTitle": [
+   "Orbit 隐私政策",
+   "Orbit Privacy Policy",
+   "Orbit 隱私政策"
+  ],
+  "privDesc": [
+   "Orbit 的数据都保存在你的 Mac 上。这里说明 Orbit 会联网做哪些事、发送什么，以及你可以怎样关闭。",
+   "Orbit keeps your data on your Mac. This page explains what Orbit connects to, what it sends, and how to turn it off.",
+   "Orbit 的資料都儲存在你的 Mac 上。這裡說明 Orbit 會聯網做哪些事、傳送什麼，以及你可以怎樣關閉。"
+  ],
+  "privH1": [
+   "隐私政策",
+   "Privacy Policy",
+   "隱私政策"
+  ],
+  "privLead": [
+   "Orbit 没有账号，也不收集使用统计。你的剪贴板、文件、搜索内容、截图与录屏都只保存在本机，不会上传到任何服务器。",
+   "Orbit has no accounts and collects no usage analytics. Your clipboard, files, searches, screenshots and recordings stay on your Mac and are never uploaded.",
+   "Orbit 沒有賬號，也不收集使用統計。你的剪貼簿、檔案、搜尋內容、截圖與錄屏都只儲存在本機，不會上傳到任何伺服器。"
+  ],
+  "privUpdated": [
+   "更新于 2026 年 12 月",
+   "Last updated December 2026",
+   "更新於 2026 年 12 月"
+  ],
+  "privLocalH": [
+   "数据保存在本机",
+   "Your data stays on your Mac",
+   "資料儲存在本機"
+  ],
+  "privLocalP": [
+   "剪贴板历史、文本片段、启动器使用记录、设置、操作记录都保存在 ~/Library/Application Support/Orbit 下。文件查找、磁盘分析、清理与卸载在本机扫描，结果不会离开这台 Mac。配置导出只生成一个你自己保存的文件。",
+   "Clipboard history, snippets, launcher usage, settings and the operation log are stored under ~/Library/Application Support/Orbit. File search, disk analysis, cleaning and uninstalling scan your Mac locally, and the results never leave it. Exporting your configuration just creates a file that you keep.",
+   "剪貼簿歷史、文字片段、啟動器使用記錄、設定、操作記錄都儲存在 ~/Library/Application Support/Orbit 下。檔案查詢、磁碟分析、清理與解除安裝在本機掃描，結果不會離開這臺 Mac。配置匯出只生成一個你自己儲存的檔案。"
+  ],
+  "privNetH": [
+   "Orbit 会发起的网络请求",
+   "Network requests Orbit makes",
+   "Orbit 會發起的網路請求"
+  ],
+  "privUpdH": [
+   "检查更新",
+   "Update checks",
+   "檢查更新"
+  ],
+  "privUpdP": [
+   "Orbit 使用 Sparkle 检查更新：默认每天从 GitHub 读取一次更新列表（appcast），发现新版本后从 GitHub 下载安装包。请求中只有常规的网络信息（IP 地址、App 版本等由网络请求本身带出的内容），不附带系统概况。可以在“通用 › 更新”中关闭自动检查。",
+   "Orbit uses Sparkle to check for updates: by default it reads the update feed (appcast) from GitHub once a day and downloads new versions from GitHub. The requests carry only what any web request carries (IP address, app version and the like) and no system profile. You can turn off automatic checks in General › Updates.",
+   "Orbit 使用 Sparkle 檢查更新：預設每天從 GitHub 讀取一次更新列表（appcast），發現新版本後從 GitHub 下載安裝包。請求中只有常規的網路資訊（IP 地址、App 版本等由網路請求本身帶出的內容），不附帶系統概況。可以在「通用 › 更新」中關閉自動檢查。"
+  ],
+  "privFixH": [
+   "在线修复",
+   "Online fixes",
+   "線上修復"
+  ],
+  "privFixP": [
+   "为了不用等新版本就能修好线上问题，Orbit（Apple 芯片版）会在启动后、唤醒后、网络恢复时以及大约每 6 小时，向 orvix.vanjay.cn 查询一次针对当前版本的修复包。请求中包含 App 标识、版本号与构建号，以及一个安装级随机标识（首次启动时随机生成的 UUID，只发送它的 SHA-256 哈希值，用于分批发布）。修复包经过签名校验后才会加载。1.1.0 之后的版本可以在“通用 › 更新”中关闭“接收在线修复”，关闭后不再发出这类请求。",
+   "So that problems can be fixed without waiting for a new release, Orbit (Apple silicon build) asks orvix.vanjay.cn for fixes to the current version after launch, after waking, when the network comes back and about every 6 hours. The request contains the app identifier, version and build number, and an installation ID (a random UUID generated on first launch; only its SHA-256 hash is sent, used for staged rollouts). Fix packages are loaded only after their signature is verified. In versions after 1.1.0, turn off Receive Online Fixes in General › Updates to stop these requests.",
+   "為了不用等新版本就能修好線上問題，Orbit（Apple 晶片版）會在啟動後、喚醒後、網路恢復時以及大約每 6 小時，向 orvix.vanjay.cn 查詢一次針對目前版本的修復包。請求中包含 App 標識、版本號與構建號，以及一個安裝級隨機標識（首次啟動時隨機生成的 UUID，只發送它的 SHA-256 雜湊值，用於分批發布）。修復包經過簽名校驗後才會載入。1.1.0 之後的版本可以在「通用 › 更新」中關閉「接收線上修復」，關閉後不再發出這類請求。"
+  ],
+  "privOtherH": [
+   "你主动使用的功能",
+   "Features you use on purpose",
+   "你主動使用的功能"
+  ],
+  "privOtherP": [
+   "启动器的网页搜索、翻译等工具只在你使用时访问对应的网站或服务；“发送反馈”（1.1.0 之后的版本）会打开 GitHub 的反馈页面，内容由你自己填写和提交。",
+   "Web searches, translation and similar launcher tools contact the corresponding site or service only when you use them. Send Feedback (in versions after 1.1.0) opens a GitHub page where you write and submit the report yourself.",
+   "啟動器的網頁搜尋、翻譯等工具只在你使用時訪問對應的網站或服務；「傳送反饋」（1.1.0 之後的版本）會開啟 GitHub 的反饋頁面，內容由你自己填寫和提交。"
+  ],
+  "privDiagH": [
+   "诊断包",
+   "Diagnostics",
+   "診斷包"
+  ],
+  "privDiagP": [
+   "1.1.0 之后的版本可以在“关于”页导出诊断包，它只保存到你选择的位置，Orbit 不会自动上传。诊断包包含版本、机型与系统版本、模块与权限状态、设置项键名（不含设置值）、Orbit 最近 24 小时的日志以及系统记录的崩溃报告，不包含剪贴板、文件内容或搜索记录。是否发送、发给谁由你决定。",
+   "In versions after 1.1.0 you can export a diagnostics package from the About page. It is saved only where you choose and Orbit never uploads it. It contains the app version, Mac model and macOS version, module and permission states, setting key names (no values), Orbit's log from the last 24 hours and crash reports recorded by the system. It does not contain clipboard items, file contents or search history. Whether and to whom you send it is up to you.",
+   "1.1.0 之後的版本可以在「關於」頁匯出診斷包，它只儲存到你選擇的位置，Orbit 不會自動上傳。診斷包包含版本、機型與系統版本、模組與權限狀態、設定項鍵名（不含設定值）、Orbit 最近 24 小時的日誌以及系統記錄的崩潰報告，不包含剪貼簿、檔案內容或搜尋記錄。是否傳送、發給誰由你決定。"
+  ],
+  "privPermH": [
+   "系统权限",
+   "System permissions",
+   "系統權限"
+  ],
+  "privPermP": [
+   "辅助功能、屏幕录制、完全磁盘访问等权限只用于在本机完成对应功能，例如整理窗口、截图、扫描可清理的文件。不需要的功能可以关闭，相应权限也就不必授予。",
+   "Accessibility, Screen Recording, Full Disk Access and other permissions are used only to do the corresponding work on your Mac, such as arranging windows, taking screenshots or scanning for files to clean. Turn off features you don't need and you won't have to grant their permissions.",
+   "輔助使用、螢幕錄製、完全磁碟訪問等權限只用於在本機完成對應功能，例如整理視窗、截圖、掃描可清理的檔案。不需要的功能可以關閉，相應權限也就不必授予。"
+  ],
+  "privContactH": [
+   "联系",
+   "Contact",
+   "聯絡"
+  ],
+  "privContactP": [
+   "对隐私有疑问，可以在 GitHub 提交反馈。",
+   "If you have questions about privacy, open an issue on GitHub.",
+   "對隱私有疑問，可以在 GitHub 提交反饋。"
+  ],
   "homeTitle": [
    "Orbit — 常驻菜单栏的 Mac 工具箱",
    "Orbit — A toolbox in your Mac's menu bar",

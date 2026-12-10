@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbit 隐私政策</title>
+<meta name="description" content="Orbit 的数据都保存在你的 Mac 上。这里说明 Orbit 会联网做哪些事、发送什么，以及你可以怎样关闭。">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orbit 隐私政策">
+<meta property="og:image" content="assets/icon-256.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<script>
+  (function () {
+    var d = document.documentElement, pref = null, q = null;
+    try { q = new URLSearchParams(location.search).get('theme'); } catch (e) {}
+    try { pref = localStorage.getItem('orbit.theme'); } catch (e) {}
+    if (q === 'light' || q === 'dark' || q === 'system') {
+      pref = q;
+    }
+    if (pref !== 'light' && pref !== 'dark') {
+      pref = 'system';
+    }
+    var dark = pref === 'dark' || (pref === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+    d.setAttribute('data-theme', dark ? 'dark' : 'light');
+    d.setAttribute('data-theme-pref', pref);
+  })();
+</script>
+<link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/tutorial.css">
+<style>
+  /* 隐私政策页：沿用教程页的页首与细线列表，正文单列、限制行宽便于阅读 */
+  .priv { width: calc(100% - var(--pad) * 2); max-width: 860px; padding: 8px 0 120px; }
+  .priv section { padding: 0 0 48px; }
+  .priv .list { margin-top: 24px; border-top: 2px solid var(--ink); }
+  .priv .list > div { padding: 22px 0 24px; border-bottom: 1px solid var(--line); }
+  .priv h3 { font-size: 19px; line-height: 1.35; }
+  .priv p { margin-top: 8px; font-size: 16px; line-height: 1.75; color: var(--ink-2); }
+  .priv a { color: var(--ink); }
+</style>
+<script src="assets/data.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body data-title-key="privTitle" data-desc-key="privDesc">
+<a class="skip" href="#main" data-i18n="skip">跳到正文</a>
+
+<header class="nav">
+  <a class="brand" href="./" aria-label="Orbit">
+    <img src="assets/img/icon-64.webp" srcset="assets/img/icon-64.webp 1x, assets/img/icon-128.webp 2x" width="34" height="34" alt="" decoding="async">
+    <span>Orbit</span>
+  </a>
+  <nav class="links" aria-label="主导航" data-i18n-attr="aria-label:navLabel">
+    <a href="./#modules" data-i18n="navFeatures">功能</a>
+    <a href="tutorial.html" data-i18n="navTutorial">使用教程</a>
+    <a href="./#faq" data-i18n="navFaq">常见问题</a>
+    <a class="keep" href="./#download" data-i18n="navDownload">下载</a>
+  </nav>
+  <div class="ctrls">
+    <div class="seg" role="group" id="langSeg" aria-label="语言" data-i18n-attr="aria-label:langLabel">
+      <button type="button" data-lang="zh-Hans" lang="zh-Hans">简</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="zh-Hant" lang="zh-Hant">繁</button>
+    </div>
+    <div class="seg theme" role="group" id="themeSeg" aria-label="外观" data-i18n-attr="aria-label:themeLabel">
+      <button type="button" data-theme-btn="light" aria-label="浅色" title="浅色" data-i18n-attr="aria-label:themeLight;title:themeLight">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+      </button>
+      <button type="button" data-theme-btn="dark" aria-label="深色" title="深色" data-i18n-attr="aria-label:themeDark;title:themeDark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/></svg>
+      </button>
+      <button type="button" data-theme-btn="system" aria-label="跟随系统" title="跟随系统" data-i18n-attr="aria-label:themeSystem;title:themeSystem">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.5V20"/></svg>
+      </button>
+    </div>
+    <a class="gh" href="https://github.com/wangwanjie/Orbit" aria-label="GitHub" data-i18n-attr="aria-label:ghLabel">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <header class="tut-head">
+    <div class="wrap">
+      <h1 data-i18n="privH1">隐私政策</h1>
+      <p class="lead" data-i18n="privLead"></p>
+      <p class="fine" data-i18n="privUpdated"></p>
+    </div>
+  </header>
+  <div class="wrap priv">
+    <section>
+      <h2 class="sect-h" data-i18n="privLocalH"></h2>
+      <p data-i18n="privLocalP"></p>
+    </section>
+    <section>
+      <h2 class="sect-h" data-i18n="privNetH"></h2>
+      <div class="list">
+        <div><h3 data-i18n="privUpdH"></h3><p data-i18n="privUpdP"></p></div>
+        <div><h3 data-i18n="privFixH"></h3><p data-i18n="privFixP"></p></div>
+        <div><h3 data-i18n="privOtherH"></h3><p data-i18n="privOtherP"></p></div>
+      </div>
+    </section>
+    <section>
+      <div class="list">
+        <div><h3 data-i18n="privDiagH"></h3><p data-i18n="privDiagP"></p></div>
+        <div><h3 data-i18n="privPermH"></h3><p data-i18n="privPermP"></p></div>
+        <div><h3 data-i18n="privContactH"></h3><p><span data-i18n="privContactP"></span> <a href="https://github.com/wangwanjie/Orbit/issues">GitHub Issues</a></p></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="./"><img src="assets/img/icon-64.webp" alt="" width="34" height="34" loading="lazy" decoding="async"><span>Orbit</span></a>
+      <nav class="foot-links" aria-label="页脚链接" data-i18n-attr="aria-label:footLabel">
+        <a href="./" data-i18n="backHome">返回首页</a>
+        <a href="tutorial.html" data-i18n="navTutorial">使用教程</a>
+        <a href="https://github.com/wangwanjie/Orbit">GitHub</a>
+        <a href="https://github.com/wangwanjie/Orbit/issues" data-i18n="feedback">反馈</a>
+        <a href="https://vanjay.cn" data-i18n="more">VanJay 的更多作品</a>
+      </nav>
+    </div>
+    <p class="copy"><span data-i18n="h.copy">Orbit 由 VanJay 制作。</span> © 2026 VanJay</p>
+  </div>
+</footer>
+</body>
+</html>
