@@ -137,9 +137,9 @@ window.ORBIT_DATA = {
    "線上修復"
   ],
   "privFixP": [
-   "为了不用等新版本就能修好线上问题，Orbit（Apple 芯片版）会在启动后、唤醒后、网络恢复时以及大约每 6 小时，向 orvix.vanjay.cn 查询一次针对当前版本的修复包。请求中包含 App 标识、版本号与构建号，以及一个安装级随机标识（首次启动时随机生成的 UUID，只发送它的 SHA-256 哈希值，用于分批发布）。修复包经过签名校验后才会加载。1.1.0 之后的版本可以在“通用 › 更新”中关闭“接收在线修复”，关闭后不再发出这类请求。",
-   "So that problems can be fixed without waiting for a new release, Orbit (Apple silicon build) asks orvix.vanjay.cn for fixes to the current version after launch, after waking, when the network comes back and about every 6 hours. The request contains the app identifier, version and build number, and an installation ID (a random UUID generated on first launch; only its SHA-256 hash is sent, used for staged rollouts). Fix packages are loaded only after their signature is verified. In versions after 1.1.0, turn off Receive Online Fixes in General › Updates to stop these requests.",
-   "為了不用等新版本就能修好線上問題，Orbit（Apple 晶片版）會在啟動後、喚醒後、網路恢復時以及大約每 6 小時，向 orvix.vanjay.cn 查詢一次針對目前版本的修復包。請求中包含 App 標識、版本號與構建號，以及一個安裝級隨機標識（首次啟動時隨機生成的 UUID，只發送它的 SHA-256 雜湊值，用於分批發布）。修復包經過簽名校驗後才會載入。1.1.0 之後的版本可以在「通用 › 更新」中關閉「接收線上修復」，關閉後不再發出這類請求。"
+   "为了不用等新版本就能修好线上问题，Orbit（Apple 芯片版）会在启动后、唤醒后、网络恢复时以及大约每 6 小时，向 orvix.vanjay.cn 查询一次针对当前版本的修复包。请求中包含 App 标识、版本号与构建号，以及一个安装级随机标识（首次启动时随机生成的 UUID，只发送它的 SHA-256 哈希值，用于分批发布）。修复包经过签名校验后才会加载。1.2.0 起可以在“通用 › 更新”中关闭“接收在线修复”，关闭后不再发出这类请求。",
+   "So that problems can be fixed without waiting for a new release, Orbit (Apple silicon build) asks orvix.vanjay.cn for fixes to the current version after launch, after waking, when the network comes back and about every 6 hours. The request contains the app identifier, version and build number, and an installation ID (a random UUID generated on first launch; only its SHA-256 hash is sent, used for staged rollouts). Fix packages are loaded only after their signature is verified. From version 1.2.0, turn off Receive Online Fixes in General › Updates to stop these requests.",
+   "為了不用等新版本就能修好線上問題，Orbit（Apple 晶片版）會在啟動後、喚醒後、網路恢復時以及大約每 6 小時，向 orvix.vanjay.cn 查詢一次針對目前版本的修復包。請求中包含 App 標識、版本號與構建號，以及一個安裝級隨機標識（首次啟動時隨機生成的 UUID，只發送它的 SHA-256 雜湊值，用於分批發布）。修復包經過簽名校驗後才會載入。1.2.0 起可以在「通用 › 更新」中關閉「接收線上修復」，關閉後不再發出這類請求。"
   ],
   "privOtherH": [
    "你主动使用的功能",
@@ -147,9 +147,9 @@ window.ORBIT_DATA = {
    "你主動使用的功能"
   ],
   "privOtherP": [
-   "启动器的网页搜索、翻译等工具只在你使用时访问对应的网站或服务；“发送反馈”（1.1.0 之后的版本）会打开 GitHub 的反馈页面，内容由你自己填写和提交。",
-   "Web searches, translation and similar launcher tools contact the corresponding site or service only when you use them. Send Feedback (in versions after 1.1.0) opens a GitHub page where you write and submit the report yourself.",
-   "啟動器的網頁搜尋、翻譯等工具只在你使用時訪問對應的網站或服務；「傳送反饋」（1.1.0 之後的版本）會開啟 GitHub 的反饋頁面，內容由你自己填寫和提交。"
+   "启动器的网页搜索、翻译等工具只在你使用时访问对应的网站或服务；“发送反馈”（1.2.0 起）会打开 GitHub 的反馈页面，内容由你自己填写和提交。",
+   "Web searches, translation and similar launcher tools contact the corresponding site or service only when you use them. Send Feedback (from version 1.2.0) opens a GitHub page where you write and submit the report yourself.",
+   "啟動器的網頁搜尋、翻譯等工具只在你使用時訪問對應的網站或服務；「傳送反饋」（1.2.0 起）會開啟 GitHub 的反饋頁面，內容由你自己填寫和提交。"
   ],
   "privDiagH": [
    "诊断包",
@@ -157,9 +157,9 @@ window.ORBIT_DATA = {
    "診斷包"
   ],
   "privDiagP": [
-   "1.1.0 之后的版本可以在“关于”页导出诊断包，它只保存到你选择的位置，Orbit 不会自动上传。诊断包包含版本、机型与系统版本、模块与权限状态、设置项键名（不含设置值）、Orbit 最近 24 小时的日志以及系统记录的崩溃报告，不包含剪贴板、文件内容或搜索记录。是否发送、发给谁由你决定。",
-   "In versions after 1.1.0 you can export a diagnostics package from the About page. It is saved only where you choose and Orbit never uploads it. It contains the app version, Mac model and macOS version, module and permission states, setting key names (no values), Orbit's log from the last 24 hours and crash reports recorded by the system. It does not contain clipboard items, file contents or search history. Whether and to whom you send it is up to you.",
-   "1.1.0 之後的版本可以在「關於」頁匯出診斷包，它只儲存到你選擇的位置，Orbit 不會自動上傳。診斷包包含版本、機型與系統版本、模組與權限狀態、設定項鍵名（不含設定值）、Orbit 最近 24 小時的日誌以及系統記錄的崩潰報告，不包含剪貼簿、檔案內容或搜尋記錄。是否傳送、發給誰由你決定。"
+   "1.2.0 起可以在“关于”页导出诊断包，它只保存到你选择的位置，Orbit 不会自动上传。诊断包包含版本、机型与系统版本、模块与权限状态、设置项键名（不含设置值）、Orbit 最近 24 小时的日志以及系统记录的崩溃报告，不包含剪贴板、文件内容或搜索记录。是否发送、发给谁由你决定。",
+   "From version 1.2.0 you can export a diagnostics package from the About page. It is saved only where you choose and Orbit never uploads it. It contains the app version, Mac model and macOS version, module and permission states, setting key names (no values), Orbit's log from the last 24 hours and crash reports recorded by the system. It does not contain clipboard items, file contents or search history. Whether and to whom you send it is up to you.",
+   "1.2.0 起可以在「關於」頁匯出診斷包，它只儲存到你選擇的位置，Orbit 不會自動上傳。診斷包包含版本、機型與系統版本、模組與權限狀態、設定項鍵名（不含設定值）、Orbit 最近 24 小時的日誌以及系統記錄的崩潰報告，不包含剪貼簿、檔案內容或搜尋記錄。是否傳送、發給誰由你決定。"
   ],
   "privPermH": [
    "系统权限",
@@ -647,9 +647,9 @@ window.ORBIT_DATA = {
    "框選、標註、複製，當場做完"
   ],
   "h.c4.d": [
-   "按 ⌃⇧A 框选区域，工具条里有箭头、画笔、文字、马赛克、模糊和序号。做完拷贝或保存，也可以贴在桌面上当参考；按 ⌃⇧O 框选，还能直接识别文字。",
-   "Press ⌃⇧A and select an area. The toolbar has arrows, a pen, text, mosaic, blur and numbered markers. Copy or save when you’re done, or pin the shot to your desktop for reference. Press ⌃⇧O instead to select an area and recognize its text.",
-   "按 ⌃⇧A 框選區域，工具條裡有箭頭、畫筆、文字、馬賽克、模糊和序號。做完複製或儲存，也可以貼在桌面上當參考；按 ⌃⇧O 框選，還能直接識別文字。"
+   "按 ⌃⇧A 框选区域，工具条里有箭头、画笔、文字、马赛克、模糊、涂黑和序号。做完拷贝或保存，也可以贴在桌面上当参考；按 ⌃⇧O 框选，还能直接识别文字。",
+   "Press ⌃⇧A and select an area. The toolbar has arrows, a pen, text, mosaic, blur, solid redaction and numbered markers. Copy or save when you’re done, or pin the shot to your desktop for reference. Press ⌃⇧O instead to select an area and recognize its text.",
+   "按 ⌃⇧A 框選區域，工具條裡有箭頭、畫筆、文字、馬賽克、模糊、塗黑和序號。做完複製或儲存，也可以貼在桌面上當參考；按 ⌃⇧O 框選，還能直接識別文字。"
   ],
   "h.c5.aria": [
    "按住 Command 拖动图标",
@@ -2123,9 +2123,9 @@ window.ORBIT_DATA = {
      "按 ⌃⇧A 區域截圖，⌃⇧S 全屏截圖。視窗截圖和延時截圖可以在「快速鍵」頁繫結快速鍵。"
     ],
     [
-     "框选后，工具条里有箭头、画笔、文字、马赛克、模糊、序号等标注工具。",
-     "After selecting, the toolbar offers arrows, a pen, text, mosaic, blur, numbered steps and more.",
-     "框選後，工具條裡有箭頭、畫筆、文字、馬賽克、模糊、序號等標註工具。"
+     "框选后，工具条里有箭头、画笔、文字、马赛克、模糊、涂黑、序号等标注工具；马赛克和模糊有强、中、弱三档。",
+     "After selecting, the toolbar offers arrows, a pen, text, mosaic, blur, solid redaction, numbered steps and more. Mosaic and blur come in three strengths.",
+     "框選後，工具條裡有箭頭、畫筆、文字、馬賽克、模糊、塗黑、序號等標註工具；馬賽克和模糊有強、中、弱三檔。"
     ],
     [
      "完成后可以拷贝或保存；也可以「贴图」，把截图固定在桌面上当参考。",
@@ -2374,9 +2374,9 @@ window.ORBIT_DATA = {
      "可以只搜 Finder 目前所在的資料夾，也可以搜某個卷的目錄。"
     ],
     [
-     "结果可以切换成列表、树形或网格。",
-     "Results can be shown as a list, a tree or a grid.",
-     "結果可以切換成列表、樹形或網格。"
+     "结果可以切换成列表、树形或网格；回车打开选中的文件，⌥⌘C 拷贝路径。默认不进入搜索位置里挂载的其他卷。",
+     "Results can be shown as a list, a tree or a grid. Press Return to open the selected file and ⌥⌘C to copy its path. By default the search doesn't descend into other volumes mounted inside the location.",
+     "結果可以切換成列表、樹形或網格；回車開啟選取的檔案，⌥⌘C 複製路徑。預設不進入搜尋位置裡掛載的其他卷。"
     ],
     [
      "搜索需要读取的目录较多，建议授予「完全磁盘访问」；受限目录可以用特权辅助程序。",
@@ -2750,6 +2750,11 @@ window.ORBIT_DATA = {
      "切换开关或选项。写入之后，Orbit 会回读一次，确认设置真的生效了。",
      "Flip a switch or choose an option. After writing it, Orbit reads the value back to confirm it took effect.",
      "切換開關或選項。寫入之後，Orbit 會回讀一次，確認設定真的生效了。"
+    ],
+    [
+     "需要重启访达或程序坞才生效的设置，点「立即重启」即可；也可以在设置中改为自动重启。",
+     "For settings that take effect only after Finder or the Dock restarts, click Restart Now, or turn on automatic restarts in the settings.",
+     "需要重啟 Finder 或 Dock 才生效的設定，點「立即重啟」即可；也可以在設定中改為自動重啟。"
     ],
     [
      "改过的项目随时可以恢复默认。",
