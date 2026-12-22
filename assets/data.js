@@ -112,9 +112,9 @@ window.ORBIT_DATA = {
    "資料儲存在本機"
   ],
   "privLocalP": [
-   "剪贴板历史、文本片段、启动器使用记录、设置、操作记录都保存在 ~/Library/Application Support/Orbit 下。文件查找、磁盘分析、清理与卸载在本机扫描，结果不会离开这台 Mac。配置导出只生成一个你自己保存的文件。",
-   "Clipboard history, snippets, launcher usage, settings and the operation log are stored under ~/Library/Application Support/Orbit. File search, disk analysis, cleaning and uninstalling scan your Mac locally, and the results never leave it. Exporting your configuration just creates a file that you keep.",
-   "剪貼簿歷史、文字片段、啟動器使用記錄、設定、操作記錄都儲存在 ~/Library/Application Support/Orbit 下。檔案查詢、磁碟分析、清理與解除安裝在本機掃描，結果不會離開這臺 Mac。配置匯出只生成一個你自己儲存的檔案。"
+   "剪贴板历史、文本片段、工作计划的任务、启动器使用记录、设置、操作记录都保存在 ~/Library/Application Support/Orbit 下。文件查找、磁盘分析、清理与卸载在本机扫描，结果不会离开这台 Mac。配置导出只生成一个你自己保存的文件。",
+   "Clipboard history, snippets, Planner tasks, launcher usage, settings and the operation log are stored under ~/Library/Application Support/Orbit. File search, disk analysis, cleaning and uninstalling scan your Mac locally, and the results never leave it. Exporting your configuration just creates a file that you keep.",
+   "剪貼簿歷史、文字片段、工作計劃的任務、啟動器使用記錄、設定、操作記錄都儲存在 ~/Library/Application Support/Orbit 下。檔案查詢、磁碟分析、清理與解除安裝在本機掃描，結果不會離開這臺 Mac。配置匯出只生成一個你自己儲存的檔案。"
   ],
   "privNetH": [
    "Orbit 会发起的网络请求",
@@ -167,9 +167,9 @@ window.ORBIT_DATA = {
    "系統權限"
   ],
   "privPermP": [
-   "辅助功能、屏幕录制、完全磁盘访问等权限只用于在本机完成对应功能，例如整理窗口、截图、扫描可清理的文件。不需要的功能可以关闭，相应权限也就不必授予。",
-   "Accessibility, Screen Recording, Full Disk Access and other permissions are used only to do the corresponding work on your Mac, such as arranging windows, taking screenshots or scanning for files to clean. Turn off features you don't need and you won't have to grant their permissions.",
-   "輔助使用、螢幕錄製、完全磁碟訪問等權限只用於在本機完成對應功能，例如整理視窗、截圖、掃描可清理的檔案。不需要的功能可以關閉，相應權限也就不必授予。"
+   "辅助功能、屏幕录制、完全磁盘访问等权限只用于在本机完成对应功能，例如整理窗口、截图、扫描可清理的文件。不需要的功能可以关闭，相应权限也就不必授予。工作计划只在你第一次给任务设置提醒时申请通知权限，提醒由系统在本机按时发出。",
+   "Accessibility, Screen Recording, Full Disk Access and other permissions are used only to do the corresponding work on your Mac, such as arranging windows, taking screenshots or scanning for files to clean. Turn off features you don't need and you won't have to grant their permissions. Planner asks for notification permission only when you first set a reminder on a task, and reminders are delivered locally by macOS.",
+   "輔助使用、螢幕錄製、完全磁碟訪問等權限只用於在本機完成對應功能，例如整理視窗、截圖、掃描可清理的檔案。不需要的功能可以關閉，相應權限也就不必授予。工作計劃只在你第一次給任務設定提醒時申請通知權限，提醒由系統在本機按時發出。"
   ],
   "privContactH": [
    "联系",
