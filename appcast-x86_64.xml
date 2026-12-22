@@ -6,6 +6,25 @@
         <description>Orbit 更新</description>
         <language>zh-cn</language>
         <item>
+            <title>Orbit 1.3.0</title>
+            <pubDate>Tue, 22 Dec 2026 14:42:59 GMT</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>新功能</h3>
+<ul>
+<li>新增“工作计划”模块：按天安排要做的事，日 / 周 / 月视图，卡片拖动改期，没定日子的事放进收集箱</li>
+<li>被临时需求打断时“插入临时任务”，按占用的工作日把后续计划整体顺延（进行中的多天任务相应延长），确认前预览受影响的任务与超出截止日期的风险，可撤销</li>
+<li>过期未完成的任务自动顺延到今天；“收工”一键把今天没做完的挪到下个工作日；节假日与调休补班可逐日设置</li>
+<li>一句话快速添加，自动识别日期、时刻、工期、#项目、@类型、优先级与重复规则，例如 <code>明天 14:00 3天 #项目 @会议 !</code>；可绑定快捷键，在任何 App 里弹出输入框记下一件事</li>
+<li>重复任务（每个工作日、每周几、隔周、每月）、到点前的系统通知（可直接标记完成或稍后提醒）、检查清单、关联链接、项目筛选、截止临近提醒与每天工作量提示</li>
+<li>按周 / 月 / 季度 / 年回顾完成数、临时插入、顺延次数、按期完成率、完成趋势、类型与项目分布，数字可点击查看明细，一键拷贝 Markdown 工作总结</li>
+<li>菜单栏图标菜单列出今天的任务；启动器中可打开工作计划、快速添加和拷贝本周总结</li>
+<li>任务数据参与配置导出与还原</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/wangwanjie/Orbit/releases/download/v1.3.0/Orbit_v1.3.0_15_x86_64.dmg" length="9800751" type="application/octet-stream" sparkle:edSignature="fU5yZUcOKEH5P2IjPCtHCqIzn2e66nClPkLUQkWeoDjwcRYq2hl4fLaZJCk3uX7vKBPIz4/KmXKRug7pDB2fDQ=="/>
+        </item>
+        <item>
             <title>Orbit 1.2.0</title>
             <pubDate>Thu, 10 Dec 2026 18:22:05 GMT</pubDate>
             <sparkle:version>14</sparkle:version>
