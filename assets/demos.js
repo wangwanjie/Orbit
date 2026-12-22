@@ -86,6 +86,26 @@
     '<div class="abs sn-tip glass"><i class="sn-ic"></i><span data-i18n="d.snippets.tip"></span></div>' +
     '</div>';
 
+  // 工作计划：周视图里插入临时任务，后面的卡片按工作日整体右移一天
+  DEMOS.planner =
+    menubar('Orbit') +
+    '<div class="desk">' +
+    '<div class="win pl-win">' + tb('d.planner.title') +
+      '<div class="pl-bar"><span class="chip s1" data-i18n="d.planner.insert"></span></div>' +
+      '<div class="pl-grid">' +
+        '<div class="pl-col"><b data-i18n="d.planner.d1"></b></div>' +
+        '<div class="pl-col"><b data-i18n="d.planner.d2"></b></div>' +
+        '<div class="pl-col"><b data-i18n="d.planner.d3"></b></div>' +
+        '<div class="pl-col"><b data-i18n="d.planner.d4"></b></div>' +
+        '<div class="pl-card pl-urgent s2" style="--c:0"><span data-i18n="d.planner.urgent"></span></div>' +
+        '<div class="pl-card pl-move" style="--c:0;--c2:1"><span data-i18n="d.planner.t1"></span></div>' +
+        '<div class="pl-card pl-move" style="--c:1;--c2:2"><span data-i18n="d.planner.t2"></span></div>' +
+        '<div class="pl-card pl-move" style="--c:2;--c2:3"><span data-i18n="d.planner.t3"></span></div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="abs toast glass s4" data-i18n="d.planner.done"></div>' +
+    '</div>';
+
   DEMOS.menubar =
     '<div class="mbd">' +
     '<div class="mb"><b>Notes</b><span class="sp"></span>' +

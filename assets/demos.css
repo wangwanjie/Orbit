@@ -430,3 +430,24 @@
 .stage .dock i:nth-child(3) { background: #30d158; }
 .stage .dock i:nth-child(4) { background: #bf5af2; }
 .stage .dock i:nth-child(5) { background: #ff453a; }
+
+/* ---------- 工作计划 ---------- */
+.stage .pl-win { left: 6%; top: 6%; width: 88%; height: 80%; }
+.stage .pl-bar { display: flex; justify-content: flex-end; padding: .5em .9em 0; }
+.stage .pl-grid { position: absolute; left: .6em; right: .6em; top: 4.4em; bottom: .6em; display: grid; grid-template-columns: repeat(4, 1fr); gap: .4em; }
+.stage .pl-col { border-radius: .5em; background: var(--wline); padding: .4em .5em; font-size: .8em; color: var(--wmute); }
+.stage .pl-col b { font-weight: 600; }
+/* 卡片绝对定位在四列之上：--c 是原来所在的列，--c2 是顺延后的列；基础样式是顺延后的结局 */
+.stage .pl-card {
+  position: absolute; width: calc(25% - .5em); left: calc(var(--c2, var(--c)) * (25% + .1em) + .1em);
+  padding: .45em .55em; border-radius: .45em; font-size: .78em; line-height: 1.25;
+  background: var(--win); box-shadow: 0 .15em .5em rgba(0, 0, 0, .14), 0 0 0 1px var(--wline); border-left: .25em solid var(--acc);
+}
+.stage .pl-move { top: 5em; animation: pl-move var(--T) cubic-bezier(.2, .8, .2, 1) infinite; animation-delay: calc(0s - var(--T)); }
+.stage .pl-urgent { top: 2.2em; border-left-color: #ff6b4a; --from: translateY(-.8em) scale(.96); }
+@keyframes pl-move {
+  0% { opacity: 0; left: calc(var(--c) * (25% + .1em) + .1em); }
+  4%, 46% { opacity: 1; left: calc(var(--c) * (25% + .1em) + .1em); }
+  58%, 93% { opacity: 1; left: calc(var(--c2) * (25% + .1em) + .1em); }
+  100% { opacity: 0; left: calc(var(--c2) * (25% + .1em) + .1em); }
+}

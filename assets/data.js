@@ -527,9 +527,9 @@ window.ORBIT_DATA = {
    "常駐選單列的<br>Mac 工具箱"
   ],
   "h.lead": [
-   "启动器、窗口管理、剪贴板历史、截图录屏、应用卸载、垃圾清理……平时要分别装的十几款工具，Orbit 放进了一个菜单栏图标。18 个模块，每个都能单独关掉，关掉的就不占资源。",
-   "A launcher, window manager, clipboard history, screenshots and recording, an uninstaller, a cleaner… the dozen-odd tools you’d normally install one by one, behind a single menu bar icon. 18 modules, each one can be switched off, and a module that’s off uses nothing.",
-   "啟動器、視窗管理、剪貼簿歷史、截圖錄屏、應用解除安裝、垃圾清理……平時要分別裝的十幾款工具，Orbit 放進了一個選單列圖示。18 個模組，每個都能單獨關掉，關掉的就不佔資源。"
+   "启动器、窗口管理、剪贴板历史、截图录屏、应用卸载、垃圾清理……平时要分别装的十几款工具，Orbit 放进了一个菜单栏图标。19 个模块，每个都能单独关掉，关掉的就不占资源。",
+   "A launcher, window manager, clipboard history, screenshots and recording, an uninstaller, a cleaner… the dozen-odd tools you’d normally install one by one, behind a single menu bar icon. 19 modules, each one can be switched off, and a module that’s off uses nothing.",
+   "啟動器、視窗管理、剪貼簿歷史、截圖錄屏、應用解除安裝、垃圾清理……平時要分別裝的十幾款工具，Orbit 放進了一個選單列圖示。19 個模組，每個都能單獨關掉，關掉的就不佔資源。"
   ],
   "h.ver": [
    "版本",
@@ -907,9 +907,9 @@ window.ORBIT_DATA = {
    "已貼到桌面"
   ],
   "h.mods.t": [
-   "18 个模块，分成四组",
-   "18 modules in four groups",
-   "18 個模組，分成四組"
+   "19 个模块，分成四组",
+   "19 modules in four groups",
+   "19 個模組，分成四組"
   ],
   "h.mods.d": [
    "每个模块单独启停，停用的不注册快捷键，也不在后台运行。所有快捷键都能在控制中心的「快捷键」页修改。",
@@ -1310,6 +1310,61 @@ window.ORBIT_DATA = {
    "展开全部",
    "All icons shown",
    "展開全部"
+  ],
+  "d.planner.title": [
+   "工作计划",
+   "Planner",
+   "工作計劃"
+  ],
+  "d.planner.insert": [
+   "插入临时任务",
+   "Insert Urgent Task",
+   "插入臨時任務"
+  ],
+  "d.planner.d1": [
+   "周一",
+   "Mon",
+   "週一"
+  ],
+  "d.planner.d2": [
+   "周二",
+   "Tue",
+   "週二"
+  ],
+  "d.planner.d3": [
+   "周三",
+   "Wed",
+   "週三"
+  ],
+  "d.planner.d4": [
+   "周四",
+   "Thu",
+   "週四"
+  ],
+  "d.planner.urgent": [
+   "排查线上支付回调",
+   "Investigate payment callbacks",
+   "排查線上支付回撥"
+  ],
+  "d.planner.t1": [
+   "登录页改版",
+   "Redesign sign-in page",
+   "登入頁改版"
+  ],
+  "d.planner.t2": [
+   "接口联调",
+   "API integration",
+   "介面聯調"
+  ],
+  "d.planner.t3": [
+   "补充测试",
+   "Add tests",
+   "補充測試"
+  ],
+  "d.planner.done": [
+   "后续 3 项任务顺延 1 个工作日",
+   "3 later tasks moved back 1 working day",
+   "後續 3 項任務順延 1 個工作日"
   ],
   "d.monitor.cpu": [
    "CPU",
@@ -1976,6 +2031,74 @@ window.ORBIT_DATA = {
     "给集合设置关键词前缀，比如「!!」，就不会在正常打字时误触发。",
     "Give a collection a keyword prefix such as “!!” so normal typing never triggers it by accident.",
     "給集合設定關鍵詞字首，比如「!!」，就不會在正常打字時誤觸發。"
+   ]
+  },
+  {
+   "id": "planner",
+   "cat": 0,
+   "key": "",
+   "alt": "",
+   "name": [
+    "工作计划",
+    "Planner",
+    "工作計劃"
+   ],
+   "what": [
+    "按天排好要做的事，被打断时一键顺延后续计划。",
+    "Plan your work day by day and push the rest back in one step when something cuts in.",
+    "按天排好要做的事，被打斷時一鍵順延後續計劃。"
+   ],
+   "tagline": [
+    "临时插进来一件急事，后面的安排自动往后挪，截止日期有没有风险一眼就知道。",
+    "When something urgent cuts in, the rest of the plan moves back on its own, and you can see right away whether any deadline is at risk.",
+    "臨時插進來一件急事，後面的安排自動往後挪，截止日期有沒有風險一眼就知道。"
+   ],
+   "steps": [
+    [
+     "从菜单栏图标菜单打开工作计划，按日、周、月查看安排；没定日子的事先放进收集箱，之后拖到某一天。",
+     "Open Planner from the menu bar icon's menu and view your plan by day, week or month. Put things without a date in the Inbox and drag them onto a day later.",
+     "從選單列圖示選單開啟工作計劃，按日、周、月檢視安排；沒定日子的事先放進收集箱，之後拖到某一天。"
+    ],
+    [
+     "在输入框里一句话添加，比如「明天 14:00 3天 #项目 @会议」，日期、时刻、工期、项目和类型会被自动识别；给「快速添加待办」绑个快捷键，在任何 App 里都能记一笔。",
+     "Add a task in one line, such as “tomorrow 14:00 3d #project @meeting”: the date, time, duration, project and type are picked up automatically. Bind a shortcut to Quick Add Task to jot something down from any app.",
+     "在輸入框裡一句話新增，比如「明天 14:00 3天 #項目 @會議」，日期、時刻、工期、項目和型別會被自動識別；給「快速新增待辦」綁個快速鍵，在任何 App 裡都能記一筆。"
+    ],
+    [
+     "被临时需求打断时点「插入临时任务」，填上占用几个工作日，后面的计划按工作日整体顺延；确认前会列出受影响的任务和会超过截止日期的风险。",
+     "When something unplanned comes up, click Insert Urgent Task and say how many working days it takes. The rest of the plan moves back by working days, and before you confirm you see which tasks are affected and which deadlines are at risk.",
+     "被臨時需求打斷時點「插入臨時任務」，填上佔用幾個工作日，後面的計劃按工作日整體順延；確認前會列出受影響的任務和會超過截止日期的風險。"
+    ],
+    [
+     "过期没做完的事会自动挪到今天；下班前点「收工」，把今天没做完的一键挪到下个工作日。节假日和调休补班可以逐日设置。",
+     "Unfinished tasks from earlier days move to today automatically. Before you leave, click Wrap Up to move whatever's left to the next working day. Holidays and make-up working days can be set day by day.",
+     "過期沒做完的事會自動挪到今天；下班前點「收工」，把今天沒做完的一鍵挪到下個工作日。節假日和調休補班可以逐日設定。"
+    ],
+    [
+     "还支持重复任务、到点前的系统通知、检查清单和关联链接。",
+     "Repeating tasks, notifications before a task starts, checklists and links are supported too.",
+     "還支援重複任務、到點前的系統通知、檢查清單和關聯連結。"
+    ],
+    [
+     "在「回顾」里按周、月、季度或年查看完成数、临时插入、顺延次数和按期完成率，一键拷贝 Markdown 工作总结。",
+     "In Review, see what you finished, how many interruptions and postponements there were and your on-time rate by week, month, quarter or year, and copy a Markdown work summary in one click.",
+     "在「回顧」裡按周、月、季度或年檢視完成數、臨時插入、順延次數和按期完成率，一鍵複製 Markdown 工作總結。"
+    ]
+   ],
+   "before": [
+    "临时插进来一件事，就得把后面几天的安排挨个改一遍；写周报时还要翻聊天记录回想做过什么。",
+    "Every interruption means rescheduling the next few days by hand, and writing a weekly report means scrolling back through chats to remember what you did.",
+    "臨時插進來一件事，就得把後面幾天的安排挨個改一遍；寫週報時還要翻聊天記錄回想做過什麼。"
+   ],
+   "after": [
+    "插入临时任务后后续计划自动顺延，写周报时拷贝一份现成的工作总结。",
+    "Insert the interruption and the rest of the plan moves itself; for the weekly report, copy a ready-made summary.",
+    "插入臨時任務後後續計劃自動順延，寫週報時複製一份現成的工作總結。"
+   ],
+   "tip": [
+    "菜单栏图标菜单里直接列出今天的任务，点一下就能打开。",
+    "Today's tasks are listed right in the menu bar icon's menu; click one to open it.",
+    "選單列圖示選單裡直接列出今天的任務，點一下就能開啟。"
    ]
   },
   {
