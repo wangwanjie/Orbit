@@ -1115,4 +1115,33 @@
       play(scene);
     }
   });
+
+  // ---------------------------------------------------------------
+  // 手机访客：DMG 在手机上用不了，改为分享或拷贝主页链接，回到 Mac 上再下载
+  // ---------------------------------------------------------------
+  var send = $('sendLink');
+  if (send && window.matchMedia('(max-width: 900px) and (pointer: coarse)').matches) {
+    var downloads = send.parentNode.querySelectorAll('a.btn');
+    for (var di = 0; di < downloads.length; di++) {
+      downloads[di].hidden = true;
+    }
+    send.hidden = false;
+    send.addEventListener('click', function () {
+      var url = 'https://orbit.vanjay.cn/';
+      if (navigator.share) {
+        // 用户取消分享时会 reject，不需要处理
+        navigator.share({ title: document.title, url: url }).catch(function () {});
+        return;
+      }
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(function () {
+          var label = send.querySelector('span');
+          label.textContent = t('h.sent');
+          setTimeout(function () {
+            label.textContent = t('h.send');
+          }, 2600);
+        }).catch(function () {});
+      }
+    });
+  }
 })();

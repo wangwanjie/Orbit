@@ -481,6 +481,16 @@ window.ORBIT_DATA = {
    "FAQ",
    "常見問題"
   ],
+  "q0": [
+   "Orbit 收费吗？",
+   "Is Orbit free?",
+   "Orbit 收費嗎？"
+  ],
+  "a0": [
+   "目前免费，19 个模块都能直接用，不需要注册账号。",
+   "Yes, it's currently free. All 19 modules work right away, with no account to create.",
+   "目前免費，19 個模組都能直接用，不需要註冊賬號。"
+  ],
   "q1": [
    "打开时提示“无法验证开发者”？",
    "macOS says it can't verify the developer?",
@@ -531,15 +541,25 @@ window.ORBIT_DATA = {
    "A launcher, window manager, clipboard history, screenshots and recording, an uninstaller, a cleaner… the dozen-odd tools you’d normally install one by one, behind a single menu bar icon. 19 modules, each one can be switched off, and a module that’s off uses nothing.",
    "啟動器、視窗管理、剪貼簿歷史、截圖錄屏、應用解除安裝、垃圾清理……平時要分別裝的十幾款工具，Orbit 放進了一個選單列圖示。19 個模組，每個都能單獨關掉，關掉的就不佔資源。"
   ],
+  "h.send": [
+   "把链接发到 Mac 上下载",
+   "Send the link to your Mac",
+   "把連結發到 Mac 上下載"
+  ],
+  "h.sent": [
+   "链接已拷贝，发到 Mac 上打开即可",
+   "Link copied. Open it on your Mac",
+   "連結已複製，發到 Mac 上開啟即可"
+  ],
   "h.ver": [
    "版本",
    "Version",
    "版本"
   ],
   "h.req": [
-   "。需要 macOS 13 或更高，安装包已通过 Apple 公证。",
-   ". Requires macOS 13 or later, notarized by Apple.",
-   "。需要 macOS 13 或更高，安裝包已通過 Apple 公證。"
+   "。免费，无需注册。需要 macOS 13 或更高，安装包已通过 Apple 公证。",
+   ". Free, no account needed. Requires macOS 13 or later, notarized by Apple.",
+   "。免費，無需註冊。需要 macOS 13 或更高，安裝包已通過 Apple 公證。"
   ],
   "h.try.d": [
    "右边是一台模拟的桌面。直接按键盘上的快捷键，或者点下面的按钮：",
