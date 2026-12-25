@@ -2095,9 +2095,14 @@ window.ORBIT_DATA = {
      "過期沒做完的事會自動挪到今天；下班前點「收工」，把今天沒做完的一鍵挪到下個工作日。節假日和調休補班可以逐日設定。"
     ],
     [
-     "还支持重复任务、到点前的系统通知、检查清单和关联链接。",
-     "Repeating tasks, notifications before a task starts, checklists and links are supported too.",
-     "還支援重複任務、到點前的系統通知、檢查清單和關聯連結。"
+     "要休假时点伞形按钮选好起止日期，假期里和之后的计划会整体顺延，确认前能预览，也能撤销。",
+     "Going on vacation? Click the umbrella button and pick the dates. Plans during and after it move back together; you can preview the change first and undo it later.",
+     "要休假時點傘形按鈕選好起止日期，假期裡和之後的計劃會整體順延，確認前能預覽，也能撤銷。"
+    ],
+    [
+     "工期可以精确到 0.1 天，状态里有「已提测」「测试中」。还支持重复任务、到点前的系统通知、检查清单和关联链接。",
+     "Durations go down to 0.1 day, and statuses include Submitted for Testing and In Testing. Repeating tasks, notifications before a task starts, checklists and links are supported too.",
+     "工期可以精確到 0.1 天，狀態裡有「已提測」「測試中」。還支援重複任務、到點前的系統通知、檢查清單和關聯連結。"
     ],
     [
      "在「回顾」里按周、月、季度或年查看完成数、临时插入、顺延次数和按期完成率，一键拷贝 Markdown 工作总结。",
@@ -2156,6 +2161,11 @@ window.ORBIT_DATA = {
      "点展开按钮显示被收起的图标，再点一次收起。也可以设成悬停或点击空白处时展开，并在几秒后自动重新收起。",
      "Click the expand button to show the hidden icons and click again to hide them. You can also expand on hover or when clicking an empty spot, and have them re-hide after a few seconds.",
      "點展開按鈕顯示被收起的圖示，再點一次收起。也可以設成懸停或點選空白處時展開，並在幾秒後自動重新收起。"
+    ],
+    [
+     "图标太多、菜单栏放不下时，隐藏的图标会自动改为在菜单栏下方列出，点一下就能操作。也可以在设置里固定为总是在菜单栏展开，或总是显示在下方。",
+     "When there are too many icons to fit, the hidden ones are listed just below the menu bar instead; click one to use it. In settings you can also choose to always expand in the menu bar or always show them below.",
+     "圖示太多、選單列放不下時，隱藏的圖示會自動改為在選單列下方列出，點一下就能操作。也可以在設定裡固定為總是在選單列展開，或總是顯示在下方。"
     ],
     [
      "被刘海遮住、被 App 菜单盖住的图标，可以在「隐藏项目面板」里找到，点一下就能操作。",
