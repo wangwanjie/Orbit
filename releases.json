@@ -1,5 +1,23 @@
 [
   {
+    "version": "1.4.1",
+    "build": "17",
+    "pubDate": "Sat, 26 Dec 2026 04:54:31 GMT",
+    "notesHTML": "<h3>修复</h3>\n<ul>\n<li>修复 macOS 26 上“隐藏的菜单栏项目”面板把 Wi‑Fi、电池、蓝牙等系统项目都显示成控制中心图标的问题，现在各自显示对应的图标</li>\n<li>过滤面板中多余的控制中心项目：没有显示在菜单栏上的，以及与其他图标重复的</li>\n</ul>\n<h3>改进</h3>\n<ul>\n<li>授予“屏幕录制”权限后，macOS 26 上的面板与菜单栏布局设置可以显示第三方图标在菜单栏里的实际样子，单色图标跟随深色 / 浅色外观</li>\n</ul>",
+    "assets": {
+      "arm64": {
+        "name": "Orbit_v1.4.1_17_arm64.dmg",
+        "length": 9330786,
+        "signature": "azyepAhkZ7NspviDoMHDkCvWX1a89OtZzoxugIgs5TuZQNZKIyEpVQukO50iXB238VHnpZqJDNVGLXv14cUVAg=="
+      },
+      "x86_64": {
+        "name": "Orbit_v1.4.1_17_x86_64.dmg",
+        "length": 9892622,
+        "signature": "Z94gL+sWIGgwm8soDzGQe55agJg1l15LdPQtNofCbDfLz8LlXehLdJ5MH+I4Y7n18ST49eGSuamUPvT1NQd3Cw=="
+      }
+    }
+  },
+  {
     "version": "1.4.0",
     "build": "16",
     "pubDate": "Fri, 25 Dec 2026 08:42:12 GMT",

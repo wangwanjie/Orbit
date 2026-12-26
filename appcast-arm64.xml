@@ -6,6 +6,23 @@
         <description>Orbit 更新</description>
         <language>zh-cn</language>
         <item>
+            <title>Orbit 1.4.1</title>
+            <pubDate>Sat, 26 Dec 2026 04:54:31 GMT</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>修复</h3>
+<ul>
+<li>修复 macOS 26 上“隐藏的菜单栏项目”面板把 Wi‑Fi、电池、蓝牙等系统项目都显示成控制中心图标的问题，现在各自显示对应的图标</li>
+<li>过滤面板中多余的控制中心项目：没有显示在菜单栏上的，以及与其他图标重复的</li>
+</ul>
+<h3>改进</h3>
+<ul>
+<li>授予“屏幕录制”权限后，macOS 26 上的面板与菜单栏布局设置可以显示第三方图标在菜单栏里的实际样子，单色图标跟随深色 / 浅色外观</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/wangwanjie/Orbit/releases/download/v1.4.1/Orbit_v1.4.1_17_arm64.dmg" length="9330786" type="application/octet-stream" sparkle:edSignature="azyepAhkZ7NspviDoMHDkCvWX1a89OtZzoxugIgs5TuZQNZKIyEpVQukO50iXB238VHnpZqJDNVGLXv14cUVAg=="/>
+        </item>
+        <item>
             <title>Orbit 1.4.0</title>
             <pubDate>Fri, 25 Dec 2026 08:42:12 GMT</pubDate>
             <sparkle:version>16</sparkle:version>
