@@ -112,9 +112,9 @@ window.ORBIT_DATA = {
    "資料儲存在本機"
   ],
   "privLocalP": [
-   "剪贴板历史、文本片段、工作计划的任务、启动器使用记录、设置、操作记录都保存在 ~/Library/Application Support/Orbit 下。文件查找、磁盘分析、清理与卸载在本机扫描，结果不会离开这台 Mac。配置导出只生成一个你自己保存的文件。",
-   "Clipboard history, snippets, Planner tasks, launcher usage, settings and the operation log are stored under ~/Library/Application Support/Orbit. File search, disk analysis, cleaning and uninstalling scan your Mac locally, and the results never leave it. Exporting your configuration just creates a file that you keep.",
-   "剪貼簿歷史、文字片段、工作計劃的任務、啟動器使用記錄、設定、操作記錄都儲存在 ~/Library/Application Support/Orbit 下。檔案查詢、磁碟分析、清理與解除安裝在本機掃描，結果不會離開這臺 Mac。配置匯出只生成一個你自己儲存的檔案。"
+   "剪贴板历史、文本片段、工作计划的任务、启动器使用记录、设置、操作记录都保存在 ~/Library/Application Support/Orbit 下。文件查找、磁盘分析、清理与卸载在本机扫描，结果不会离开这台 Mac。配置导出只生成一个你自己保存的文件。如果你给工作计划开启自动同步，任务会写入你选择的文件夹；该文件夹在共享服务器或云盘上时，数据也会保存到那里。",
+   "Clipboard history, snippets, Planner tasks, launcher usage, settings and the operation log are stored under ~/Library/Application Support/Orbit. File search, disk analysis, cleaning and uninstalling scan your Mac locally, and the results never leave it. Exporting your configuration just creates a file that you keep. If you turn on automatic sync for Planner, your tasks are written to the folder you choose; if that folder is on a file server or cloud drive, the data is stored there too.",
+   "剪貼簿歷史、文字片段、工作計劃的任務、啟動器使用記錄、設定、操作記錄都儲存在 ~/Library/Application Support/Orbit 下。檔案查詢、磁碟分析、清理與解除安裝在本機掃描，結果不會離開這臺 Mac。配置匯出只生成一個你自己儲存的檔案。如果你給工作計劃開啟自動同步，任務會寫入你選擇的資料夾；該資料夾在共享伺服器或雲盤上時，資料也會儲存到那裡。"
   ],
   "privNetH": [
    "Orbit 会发起的网络请求",
@@ -2108,6 +2108,11 @@ window.ORBIT_DATA = {
      "在「回顾」里按周、月、季度或年查看完成数、临时插入、顺延次数和按期完成率，一键拷贝 Markdown 工作总结。",
      "In Review, see what you finished, how many interruptions and postponements there were and your on-time rate by week, month, quarter or year, and copy a Markdown work summary in one click.",
      "在「回顧」裡按周、月、季度或年檢視完成數、臨時插入、順延次數和按期完成率，一鍵複製 Markdown 工作總結。"
+    ],
+    [
+     "在两台电脑上都用？点工具栏的同步按钮导出，到另一台上导入。两边的改动逐项合并，以最后修改的为准；合并前能看到会新增、更新、删除多少项，也能撤销。想更省事，就在两台电脑上选同一个共享文件夹（SMB、WebDAV 或 iCloud 云盘），之后自动同步。",
+     "Working on two Macs? Click the sync button in the toolbar to export your plan, then import it on the other Mac. Changes from both are merged task by task and the latest edit wins. You see how many tasks will be added, updated or deleted before merging, and you can undo it. To make it automatic, choose the same shared folder on both Macs (SMB, WebDAV or iCloud Drive).",
+     "在兩臺電腦上都用？點工具欄的同步按鈕匯出，到另一臺上匯入。兩邊的改動逐項合併，以最後修改的為準；合併前能看到會新增、更新、刪除多少項，也能撤銷。想更省事，就在兩臺電腦上選同一個共享資料夾（SMB、WebDAV 或 iCloud 雲盤），之後自動同步。"
     ]
    ],
    "before": [
