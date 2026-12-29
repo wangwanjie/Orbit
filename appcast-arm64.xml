@@ -6,6 +6,30 @@
         <description>Orbit 更新</description>
         <language>zh-cn</language>
         <item>
+            <title>Orbit 1.5.0</title>
+            <pubDate>Tue, 29 Dec 2026 05:46:53 GMT</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>新功能</h3>
+<ul>
+<li>工作计划可以在多台 Mac 之间自动同步：在“工作计划”设置页选择同一个共享文件夹（SMB、WebDAV 挂载目录或 iCloud 云盘）即可。改动几秒内写入，每 30 秒查看一次其他电脑的改动；断开时照常使用，重新连上后自动补上</li>
+<li>工作计划可以单独导出成 <code>.orbitplan</code> 文件，在另一台 Mac 上导入或双击打开。导入前列出会新增、更新、删除多少项，导入后可以撤销</li>
+<li>同步和导入都是逐项合并：同一项任务以最后修改的为准，删除任务、停止重复也会同步到另一台</li>
+</ul>
+<h3>改进</h3>
+<ul>
+<li>工作计划的周视图直接列出子项并可勾选，月视图显示完成进度，格子有空位时列出子项</li>
+<li>已有功能窗口打开时，点击 Dock 图标会把它带到前台，不再另外打开控制中心</li>
+</ul>
+<h3>修复</h3>
+<ul>
+<li>修复剪贴板监听与其他操作同时访问剪贴板时，Orbit 可能不定时退出的问题</li>
+</ul>
+<p>使用同步时，请把每台 Mac 都更新到 1.5.0。同步文件没有加密，请选择只有你能访问的文件夹。</p>]]></description>
+            <enclosure url="https://github.com/wangwanjie/Orbit/releases/download/v1.5.0/Orbit_v1.5.0_18_arm64.dmg" length="9410408" type="application/octet-stream" sparkle:edSignature="c62tF7WUNgtJ8HM19Xze7CRAbSS2CW8dHp43+Are2WzLs0w+aFqTJUN0bz+6FZFI6QWri2XHw+wkz5hFbY/9BQ=="/>
+        </item>
+        <item>
             <title>Orbit 1.4.1</title>
             <pubDate>Sat, 26 Dec 2026 04:54:31 GMT</pubDate>
             <sparkle:version>17</sparkle:version>
