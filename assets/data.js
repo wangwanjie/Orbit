@@ -127,19 +127,9 @@ window.ORBIT_DATA = {
    "檢查更新"
   ],
   "privUpdP": [
-   "Orbit 使用 Sparkle 检查更新：默认每天从 GitHub 读取一次更新列表（appcast），发现新版本后从 GitHub 下载安装包。请求中只有常规的网络信息（IP 地址、App 版本等由网络请求本身带出的内容），不附带系统概况。可以在“通用 › 更新”中关闭自动检查。",
-   "Orbit uses Sparkle to check for updates: by default it reads the update feed (appcast) from GitHub once a day and downloads new versions from GitHub. The requests carry only what any web request carries (IP address, app version and the like) and no system profile. You can turn off automatic checks in General › Updates.",
-   "Orbit 使用 Sparkle 檢查更新：預設每天從 GitHub 讀取一次更新列表（appcast），發現新版本後從 GitHub 下載安裝包。請求中只有常規的網路資訊（IP 地址、App 版本等由網路請求本身帶出的內容），不附帶系統概況。可以在「通用 › 更新」中關閉自動檢查。"
-  ],
-  "privFixH": [
-   "在线修复",
-   "Online fixes",
-   "線上修復"
-  ],
-  "privFixP": [
-   "为了不用等新版本就能修好线上问题，Orbit（Apple 芯片版）会在启动后、唤醒后、网络恢复时以及大约每 6 小时，向 orvix.vanjay.cn 查询一次针对当前版本的修复包。请求中包含 App 标识、版本号与构建号，以及一个安装级随机标识（首次启动时随机生成的 UUID，只发送它的 SHA-256 哈希值，用于分批发布）。修复包经过签名校验后才会加载。1.2.0 起可以在“通用 › 更新”中关闭“接收在线修复”，关闭后不再发出这类请求。",
-   "So that problems can be fixed without waiting for a new release, Orbit (Apple silicon build) asks orvix.vanjay.cn for fixes to the current version after launch, after waking, when the network comes back and about every 6 hours. The request contains the app identifier, version and build number, and an installation ID (a random UUID generated on first launch; only its SHA-256 hash is sent, used for staged rollouts). Fix packages are loaded only after their signature is verified. From version 1.2.0, turn off Receive Online Fixes in General › Updates to stop these requests.",
-   "為了不用等新版本就能修好線上問題，Orbit（Apple 晶片版）會在啟動後、喚醒後、網路恢復時以及大約每 6 小時，向 orvix.vanjay.cn 查詢一次針對目前版本的修復包。請求中包含 App 標識、版本號與構建號，以及一個安裝級隨機標識（首次啟動時隨機生成的 UUID，只發送它的 SHA-256 雜湊值，用於分批發布）。修復包經過簽名校驗後才會載入。1.2.0 起可以在「通用 › 更新」中關閉「接收線上修復」，關閉後不再發出這類請求。"
+   "Orbit 使用 Sparkle 检查更新：默认每天从 GitHub 读取一次更新列表（appcast），发现新版本后从 GitHub 下载安装包。请求中只有常规的网络信息（IP 地址、App 版本等由网络请求本身带出的内容），不附带系统概况。Apple 芯片版还会在启动后、唤醒后、网络恢复时以及大约每 6 小时，向我们的服务器 orvix.vanjay.cn 查询一次适用于当前版本的更新内容，请求包含 App 标识、版本号与构建号，以及一个随机安装标识的 SHA-256 哈希值（用于分批发布），内容经过签名校验后才会使用。这些检查都可以在“通用 › 更新”中关闭。",
+   "Orbit uses Sparkle to check for updates: by default it reads the update feed (appcast) from GitHub once a day and downloads new versions from GitHub. The requests carry only what any web request carries (IP address, app version and the like) and no system profile. The Apple silicon build also asks our server, orvix.vanjay.cn, for updates to the current version after launch, after waking, when the network comes back and about every 6 hours. That request contains the app identifier, version and build number, and the SHA-256 hash of a random installation ID (used for staged rollouts), and what it returns is used only after its signature is verified. You can turn all of these checks off in General › Updates.",
+   "Orbit 使用 Sparkle 檢查更新：預設每天從 GitHub 讀取一次更新列表（appcast），發現新版本後從 GitHub 下載安裝包。請求中只有常規的網路資訊（IP 地址、App 版本等由網路請求本身帶出的內容），不附帶系統概況。Apple 晶片版還會在啟動後、喚醒後、網路恢復時以及大約每 6 小時，向我們的伺服器 orvix.vanjay.cn 查詢一次適用於目前版本的更新內容，請求包含 App 標識、版本號與構建號，以及一個隨機安裝標識的 SHA-256 雜湊值（用於分批發布），內容經過簽名校驗後才會使用。這些檢查都可以在「通用 › 更新」中關閉。"
   ],
   "privOtherH": [
    "你主动使用的功能",
@@ -157,9 +147,9 @@ window.ORBIT_DATA = {
    "Mac App Store 版本"
   ],
   "privStoreP": [
-   "从 Mac App Store 安装的 Orbit 不含自动更新、在线修复与翻译，自身不发起任何网络连接；更新由 App Store 提供。它运行在系统沙盒里，数据保存在 ~/Library/Containers/cn.vanjay.Orbit.mas 下，只能访问“下载”文件夹和你亲自选择的文件夹。它不监听键盘；“辅助功能”权限只用来替你按下粘贴、拷贝或滚动。我们不从这个版本收集任何数据。",
-   "Orbit from the Mac App Store has no built-in updater, online fixes or translation, and makes no network connections itself; updates come from the App Store. It runs in the macOS sandbox, keeps its data under ~/Library/Containers/cn.vanjay.Orbit.mas, and can reach only your Downloads folder and the folders you choose. It does not monitor the keyboard; the Accessibility permission is used only to paste, copy or scroll for you. We collect no data from this version.",
-   "從 Mac App Store 安裝的 Orbit 不含自動更新、線上修復與翻譯，自身不發起任何網路連線；更新由 App Store 提供。它執行在系統沙盒裡，資料儲存在 ~/Library/Containers/cn.vanjay.Orbit.mas 下，只能訪問「下載」資料夾和你親自選擇的資料夾。它不監聽鍵盤；「輔助使用」權限只用來替你按下貼上、複製或滾動。我們不從這個版本收集任何資料。"
+   "从 Mac App Store 安装的 Orbit 不含自动更新与翻译，自身不发起任何网络连接；更新由 App Store 提供。它运行在系统沙盒里，数据保存在 ~/Library/Containers/cn.vanjay.Orbit.mas 下，只能访问“下载”文件夹和你亲自选择的文件夹。它不监听键盘；“辅助功能”权限只用来替你按下粘贴、拷贝或滚动。我们不从这个版本收集任何数据。",
+   "Orbit from the Mac App Store has no built-in updater or translation, and makes no network connections itself; updates come from the App Store. It runs in the macOS sandbox, keeps its data under ~/Library/Containers/cn.vanjay.Orbit.mas, and can reach only your Downloads folder and the folders you choose. It does not monitor the keyboard; the Accessibility permission is used only to paste, copy or scroll for you. We collect no data from this version.",
+   "從 Mac App Store 安裝的 Orbit 不含自動更新與翻譯，自身不發起任何網路連線；更新由 App Store 提供。它執行在系統沙盒裡，資料儲存在 ~/Library/Containers/cn.vanjay.Orbit.mas 下，只能訪問「下載」資料夾和你親自選擇的資料夾。它不監聽鍵盤；「輔助使用」權限只用來替你按下貼上、複製或滾動。我們不從這個版本收集任何資料。"
   ],
   "privDiagH": [
    "诊断包",
