@@ -451,3 +451,16 @@
   58%, 93% { opacity: 1; left: calc(var(--c2) * (25% + .1em) + .1em); }
   100% { opacity: 0; left: calc(var(--c2) * (25% + .1em) + .1em); }
 }
+
+/* ============ 键鼠增强 ============ */
+.stage .in-keys { left: 0; right: 0; bottom: 20%; display: flex; justify-content: center; gap: .4em; font-size: 1.15em; z-index: 4; }
+
+/* ============ 保持唤醒 ============ */
+.stage .mb .aw-cup { width: 1.25em; height: 1.25em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.stage .aw-win { left: 8%; top: 16%; width: 50%; height: 40%; }
+.stage .aw-bar { height: .7em; margin: 1.4em .9em .8em; border-radius: .35em; background: var(--wline); overflow: hidden; }
+.stage .aw-bar i { display: block; height: 100%; width: 86%; border-radius: inherit; background: var(--acc); animation: aw-bar var(--T) linear infinite; animation-delay: calc(0s - var(--T)); }
+@keyframes aw-bar { 0% { width: 12%; } 93%, 100% { width: 86%; } }
+.stage .aw-menu { right: 6%; top: 4%; width: 32%; padding: .4em; border-radius: .7em; font-size: .88em; z-index: 3; }
+.stage .aw-menu div { padding: .35em .7em; border-radius: .4em; }
+.stage .aw-menu .on { background: var(--acc); color: #fff; }

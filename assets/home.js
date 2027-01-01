@@ -1038,8 +1038,8 @@
     }
   }
 
-  // 清理窗口的侧边栏：系统组的 6 个模块 + 设置组
-  var SIDE_COLORS = { login: '#7D7AF0', uninstaller: '#B98A5E', cleaner: '#3CC4D6', privacy: '#3C8CF0', maintenance: '#F59A3B', tweaks: '#46C26A' };
+  // 清理窗口的侧边栏：系统组的 7 个模块 + 设置组
+  var SIDE_COLORS = { awake: '#B98A5E', login: '#7D7AF0', uninstaller: '#B98A5E', cleaner: '#3CC4D6', privacy: '#3C8CF0', maintenance: '#F59A3B', tweaks: '#46C26A' };
   function renderCleanSide() {
     var mods = O.data.modules;
     var html = '<div class="grp">' + esc(O.pick(O.data.categories[3].name)) + '</div>';

@@ -292,6 +292,27 @@
     '<div class="dock glass"><i></i><i></i><i></i><i></i><i></i></div>' +
     '</div>';
 
+  // 键鼠增强：按下 ⌘Q 只出现提示，窗口还在
+  DEMOS.input =
+    menubar('Safari') +
+    '<div class="desk">' +
+    '<div class="win tw-win">' + tb() +
+      '<div class="tw-row"><span class="nm" data-i18n="d.input.t1"></span><i class="tg flip"></i></div>' +
+      '<div class="tw-row"><span class="nm" data-i18n="d.input.t2"></span><i class="tg flip"></i></div>' +
+    '</div>' +
+    '<div class="abs in-keys s3">' + sk(['⌘', 'Q']) + '</div>' +
+    '<div class="abs toast glass s4" data-i18n="d.input.hint"></div>' +
+    '</div>';
+
+  // 保持唤醒：选好时长后菜单栏出现咖啡杯，下载继续
+  DEMOS.awake =
+    menubar('Finder', '<svg class="aw-cup s3" viewBox="0 0 24 24"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 9.5h2a2.5 2.5 0 0 1 0 5h-2M4 21h12"/></svg><i class="ic"></i>') +
+    '<div class="desk">' +
+    '<div class="win aw-win">' + tb('d.awake.title') + '<div class="aw-bar"><i></i></div><div class="ln" style="width:58%"></div></div>' +
+    '<div class="abs aw-menu glass s1"><div class="on" data-i18n="d.awake.m1"></div><div data-i18n="d.awake.m2"></div><div data-i18n="d.awake.m3"></div></div>' +
+    '<div class="abs toast glass s4" data-i18n="d.awake.on"></div>' +
+    '</div>';
+
   // 把一个演示渲染进容器，并接上“进入视口才播放”和“重播”
   var observer = null;
   function getObserver() {

@@ -102,9 +102,9 @@ window.ORBIT_DATA = {
    "Orbit 沒有賬號，也不收集使用統計。你的剪貼簿、檔案、搜尋內容、截圖與錄屏都只儲存在本機，不會上傳到任何伺服器。"
   ],
   "privUpdated": [
-   "更新于 2026 年 12 月",
-   "Last updated December 2026",
-   "更新於 2026 年 12 月"
+   "更新于 2027 年 1 月",
+   "Last updated January 2027",
+   "更新於 2027 年 1 月"
   ],
   "privLocalH": [
    "数据保存在本机",
@@ -112,9 +112,9 @@ window.ORBIT_DATA = {
    "資料儲存在本機"
   ],
   "privLocalP": [
-   "剪贴板历史、文本片段、工作计划的任务、启动器使用记录、设置、操作记录都保存在 ~/Library/Application Support/Orbit 下。文件查找、磁盘分析、清理与卸载在本机扫描，结果不会离开这台 Mac。配置导出只生成一个你自己保存的文件。如果你给工作计划开启自动同步，任务会写入你选择的文件夹；该文件夹在共享服务器或云盘上时，数据也会保存到那里。",
-   "Clipboard history, snippets, Planner tasks, launcher usage, settings and the operation log are stored under ~/Library/Application Support/Orbit. File search, disk analysis, cleaning and uninstalling scan your Mac locally, and the results never leave it. Exporting your configuration just creates a file that you keep. If you turn on automatic sync for Planner, your tasks are written to the folder you choose; if that folder is on a file server or cloud drive, the data is stored there too.",
-   "剪貼簿歷史、文字片段、工作計劃的任務、啟動器使用記錄、設定、操作記錄都儲存在 ~/Library/Application Support/Orbit 下。檔案查詢、磁碟分析、清理與解除安裝在本機掃描，結果不會離開這臺 Mac。配置匯出只生成一個你自己儲存的檔案。如果你給工作計劃開啟自動同步，任務會寫入你選擇的資料夾；該資料夾在共享伺服器或雲盤上時，資料也會儲存到那裡。"
+   "剪贴板历史、文本片段、工作计划的任务、启动器使用记录、设置、操作记录都保存在 ~/Library/Application Support/Orbit 下。文件查找、磁盘分析、清理与卸载在本机扫描，结果不会离开这台 Mac。配置导出只生成一个你自己保存的文件。如果你给工作计划开启自动同步，任务会写入你选择的文件夹；该文件夹在共享服务器或云盘上时，数据也会保存到那里。从 1.6.0 起，剪贴板图片中的文字由 macOS 自带的识别功能在本机识别，只保存在剪贴板数据库里，随图片一起删除，可以在剪贴板设置里关闭并清除。",
+   "Clipboard history, snippets, Planner tasks, launcher usage, settings and the operation log are stored under ~/Library/Application Support/Orbit. File search, disk analysis, cleaning and uninstalling scan your Mac locally, and the results never leave it. Exporting your configuration just creates a file that you keep. If you turn on automatic sync for Planner, your tasks are written to the folder you choose; if that folder is on a file server or cloud drive, the data is stored there too. From version 1.6.0, text in clipboard images is recognized on your Mac with the recognition built into macOS. It is kept only in the clipboard database, is deleted together with the image, and can be turned off and cleared in the Clipboard settings.",
+   "剪貼簿歷史、文字片段、工作計劃的任務、啟動器使用記錄、設定、操作記錄都儲存在 ~/Library/Application Support/Orbit 下。檔案查詢、磁碟分析、清理與解除安裝在本機掃描，結果不會離開這臺 Mac。配置匯出只生成一個你自己儲存的檔案。如果你給工作計劃開啟自動同步，任務會寫入你選擇的資料夾；該資料夾在共享伺服器或雲盤上時，資料也會儲存到那裡。從 1.6.0 起，剪貼簿圖片中的文字由 macOS 自帶的識別功能在本機識別，只儲存在剪貼簿資料庫裡，隨圖片一起刪除，可以在剪貼簿設定裡關閉並清除。"
   ],
   "privNetH": [
    "Orbit 会发起的网络请求",
@@ -167,9 +167,9 @@ window.ORBIT_DATA = {
    "系統權限"
   ],
   "privPermP": [
-   "辅助功能、屏幕录制、完全磁盘访问等权限只用于在本机完成对应功能，例如整理窗口、截图、扫描可清理的文件。不需要的功能可以关闭，相应权限也就不必授予。工作计划只在你第一次给任务设置提醒时申请通知权限，提醒由系统在本机按时发出。",
-   "Accessibility, Screen Recording, Full Disk Access and other permissions are used only to do the corresponding work on your Mac, such as arranging windows, taking screenshots or scanning for files to clean. Turn off features you don't need and you won't have to grant their permissions. Planner asks for notification permission only when you first set a reminder on a task, and reminders are delivered locally by macOS.",
-   "輔助使用、螢幕錄製、完全磁碟訪問等權限只用於在本機完成對應功能，例如整理視窗、截圖、掃描可清理的檔案。不需要的功能可以關閉，相應權限也就不必授予。工作計劃只在你第一次給任務設定提醒時申請通知權限，提醒由系統在本機按時發出。"
+   "辅助功能、屏幕录制、完全磁盘访问等权限只用于在本机完成对应功能，例如整理窗口、截图、扫描可清理的文件。不需要的功能可以关闭，相应权限也就不必授予。工作计划只在你第一次给任务设置提醒时申请通知权限，提醒由系统在本机按时发出。从 1.6.0 起，工作计划可以显示系统日历中的会议：默认关闭，你打开时才申请日历权限；Orbit 只读取日程的标题、时间、地点、备注、链接和你的参加状态，不修改日历，也不上传、同步或导出这些内容。",
+   "Accessibility, Screen Recording, Full Disk Access and other permissions are used only to do the corresponding work on your Mac, such as arranging windows, taking screenshots or scanning for files to clean. Turn off features you don't need and you won't have to grant their permissions. Planner asks for notification permission only when you first set a reminder on a task, and reminders are delivered locally by macOS. From version 1.6.0, Planner can show meetings from your system calendar. This is off by default and calendar access is requested only when you turn it on. Orbit reads only each event’s title, time, location, notes, links and your response; it never changes your calendar, and never uploads, syncs or exports this information.",
+   "輔助使用、螢幕錄製、完全磁碟訪問等權限只用於在本機完成對應功能，例如整理視窗、截圖、掃描可清理的檔案。不需要的功能可以關閉，相應權限也就不必授予。工作計劃只在你第一次給任務設定提醒時申請通知權限，提醒由系統在本機按時發出。從 1.6.0 起，工作計劃可以顯示系統日曆中的會議：預設關閉，你開啟時才申請日曆權限；Orbit 只讀取日程的標題、時間、地點、備註、連結和你的參加狀態，不修改日曆，也不上傳、同步或匯出這些內容。"
   ],
   "privContactH": [
    "联系",
@@ -487,9 +487,9 @@ window.ORBIT_DATA = {
    "Orbit 收費嗎？"
   ],
   "a0": [
-   "目前免费，19 个模块都能直接用，不需要注册账号。",
-   "Yes, it's currently free. All 19 modules work right away, with no account to create.",
-   "目前免費，19 個模組都能直接用，不需要註冊賬號。"
+   "目前免费，21 个模块都能直接用，不需要注册账号。",
+   "Yes, it's currently free. All 21 modules work right away, with no account to create.",
+   "目前免費，21 個模組都能直接用，不需要註冊賬號。"
   ],
   "q1": [
    "打开时提示“无法验证开发者”？",
@@ -537,9 +537,9 @@ window.ORBIT_DATA = {
    "常駐選單列的<br>Mac 工具箱"
   ],
   "h.lead": [
-   "启动器、窗口管理、剪贴板历史、截图录屏、应用卸载、垃圾清理……平时要分别装的十几款工具，Orbit 放进了一个菜单栏图标。19 个模块，每个都能单独关掉，关掉的就不占资源。",
-   "A launcher, window manager, clipboard history, screenshots and recording, an uninstaller, a cleaner… the dozen-odd tools you’d normally install one by one, behind a single menu bar icon. 19 modules, each one can be switched off, and a module that’s off uses nothing.",
-   "啟動器、視窗管理、剪貼簿歷史、截圖錄屏、應用解除安裝、垃圾清理……平時要分別裝的十幾款工具，Orbit 放進了一個選單列圖示。19 個模組，每個都能單獨關掉，關掉的就不佔資源。"
+   "启动器、窗口管理、剪贴板历史、截图录屏、应用卸载、垃圾清理……平时要分别装的十几款工具，Orbit 放进了一个菜单栏图标。21 个模块，每个都能单独关掉，关掉的就不占资源。",
+   "A launcher, window manager, clipboard history, screenshots and recording, an uninstaller, a cleaner… the dozen-odd tools you’d normally install one by one, behind a single menu bar icon. 21 modules, each one can be switched off, and a module that’s off uses nothing.",
+   "啟動器、視窗管理、剪貼簿歷史、截圖錄屏、應用解除安裝、垃圾清理……平時要分別裝的十幾款工具，Orbit 放進了一個選單列圖示。21 個模組，每個都能單獨關掉，關掉的就不佔資源。"
   ],
   "h.send": [
    "把链接发到 Mac 上下载",
@@ -927,9 +927,9 @@ window.ORBIT_DATA = {
    "已貼到桌面"
   ],
   "h.mods.t": [
-   "19 个模块，分成四组",
-   "19 modules in four groups",
-   "19 個模組，分成四組"
+   "21 个模块，分成四组",
+   "21 modules in four groups",
+   "21 個模組，分成四組"
   ],
   "h.mods.d": [
    "每个模块单独启停，停用的不注册快捷键，也不在后台运行。所有快捷键都能在控制中心的「快捷键」页修改。",
@@ -1731,6 +1731,46 @@ window.ORBIT_DATA = {
    "Snippets · Office address",
    "文字片段 · 公司地址"
   ],
+  "d.input.hint": [
+   "按住 ⌘Q 退出 Safari",
+   "Hold ⌘Q to quit Safari",
+   "按住 ⌘Q 退出 Safari"
+  ],
+  "d.input.t1": [
+   "按 App 切换输入法",
+   "Switch input source per app",
+   "按 App 切換輸入法"
+  ],
+  "d.input.t2": [
+   "滚轮方向与触控板相反",
+   "Reverse the mouse wheel",
+   "滾輪方向與觸控板相反"
+  ],
+  "d.awake.title": [
+   "正在下载",
+   "Downloading",
+   "正在下載"
+  ],
+  "d.awake.m1": [
+   "1 小时",
+   "1 hour",
+   "1 小時"
+  ],
+  "d.awake.m2": [
+   "直到 App 退出",
+   "Until an app quits",
+   "直到 App 退出"
+  ],
+  "d.awake.m3": [
+   "直到手动关闭",
+   "Until turned off",
+   "直到手動關閉"
+  ],
+  "d.awake.on": [
+   "保持唤醒 · 剩余 59 分钟",
+   "Keep Awake · 59 min left",
+   "保持喚醒 · 剩餘 59 分鐘"
+  ],
   "d.tweaks.t1": [
    "自动隐藏程序坞",
    "Automatically hide the Dock",
@@ -1824,6 +1864,16 @@ window.ORBIT_DATA = {
      "「gh swift」這樣的「關鍵詞 + 空格 + 內容」會交給對應的搜尋引擎；「f 關鍵詞」只搜檔案；「quit 應用名」退出正在執行的應用。"
     ],
     [
+     "在任何 App 里选中文字，按 ⌥⇧Space，直接翻译、搜索、建任务、存片段，或转换后替换原文；网址、时间戳、算式和 JSON 会自动识别。在访达里选中文件也可以用。",
+     "Select text in any app and press ⌥⇧Space to translate it, search for it, turn it into a task or snippet, or transform and replace it. URLs, timestamps, sums and JSON are recognized automatically. It works on files selected in Finder too.",
+     "在任何 App 裡選取文字，按 ⌥⇧Space，直接翻譯、搜尋、建任務、存片段，或轉換後替換原文；網址、時間戳、算式和 JSON 會自動識別。在 Finder 裡選取檔案也可以用。"
+    ],
+    [
+     "端口被占了，输入「port 3000」，看是哪个进程、哪个项目在用，回车结束它；U 盘推不出来，输入「eject」，会列出正在占用它的 App。",
+     "Port taken? Type “port 3000” to see which process and project is using it, and press Return to end it. Drive won’t eject? Type “eject” and Orbit lists the apps that are using it.",
+     "埠被佔了，輸入「port 3000」，看是哪個程序、哪個項目在用，回車結束它；U 盤推不出來，輸入「eject」，會列出正在佔用它的 App。"
+    ],
+    [
      "忘了能输入什么？输入 ? 查看全部命令。",
      "Forgot what you can type? Enter ? to list every command.",
      "忘了能輸入什麼？輸入 ? 檢視全部命令。"
@@ -1896,6 +1946,16 @@ window.ORBIT_DATA = {
      "有多塊顯示器時，可以把視窗送到上一個或下一個顯示器。一共有 26 個動作，沒有預設快速鍵的可以自己繫結。"
     ],
     [
+     "打开「记住每种显示器组合的窗口位置」，插拔外接显示器或唤醒后，窗口会自动回到原来的位置，可以撤销。",
+     "Turn on window position memory for each display setup, and your windows return to where they were after you plug in or unplug a display or wake the Mac. You can undo it.",
+     "開啟「記住每種顯示器組合的視窗位置」，插拔外接顯示器或喚醒後，視窗會自動回到原來的位置，可以撤銷。"
+    ],
+    [
+     "把写代码、开会各自的窗口摆法存成布局，之后从菜单栏或启动器一键摆好。",
+     "Save your window arrangements for coding or meetings as layouts, then apply them from the menu bar or the launcher.",
+     "把寫程式碼、開會各自的視窗擺法存成佈局，之後從選單列或啟動器一鍵擺好。"
+    ],
+    [
      "需要授予「辅助功能」权限。",
      "Needs the Accessibility permission.",
      "需要授予「輔助使用」權限。"
@@ -1957,6 +2017,16 @@ window.ORBIT_DATA = {
      "选中一条，回车直接粘贴到当前 App；右键菜单里有「粘贴为纯文本」。",
      "Pick an item and press Return to paste it straight into the current app. The right-click menu has Paste as Plain Text.",
      "選取一條，回車直接貼上到目前 App；右鍵選單裡有「貼上為純文字」。"
+    ],
+    [
+     "记得截过一张图却找不到？直接搜图片里的文字，右键还能把图中文字拷贝出来。识别在本机完成，可以关闭。",
+     "Can’t find a screenshot? Search for the words in it, and right-click to copy the text out. Recognition runs on your Mac and can be turned off.",
+     "記得截過一張圖卻找不到？直接搜圖片裡的文字，右鍵還能把圖中文字複製出來。識別在本機完成，可以關閉。"
+    ],
+    [
+     "填表时用「依次粘贴」：连续复制几条，再按顺序一条条粘贴，不用来回切换窗口。先在设置里给它绑快捷键。",
+     "Filling in a form? Use the paste queue: copy several items in a row, then paste them one by one in order without switching back and forth. Set its shortcuts in the settings first.",
+     "填表時用「依次貼上」：連續複製幾條，再按順序一條條貼上，不用來回切換視窗。先在設定裡給它綁快速鍵。"
     ],
     [
      "常用的内容可以「固定」或放进收藏夹，它们不会被清理。",
@@ -2105,6 +2175,11 @@ window.ORBIT_DATA = {
      "工期可以精確到 0.1 天，狀態裡有「已提測」「測試中」。還支援重複任務、到點前的系統通知、檢查清單和關聯連結。"
     ],
     [
+     "在设置里打开系统日历，当天的会议会和任务排在一起，并计入工作量；到点提醒，点一下就能入会，支持腾讯会议、飞书、钉钉、Zoom、Teams、Google Meet 等。",
+     "Turn on the system calendar in the settings to see the day’s meetings next to your tasks and counted in your workload. You’re reminded when one starts and can join in one click, with support for Zoom, Teams, Google Meet, Webex, Tencent Meeting, Feishu, DingTalk and more.",
+     "在設定裡開啟系統日曆，當天的會議會和任務排在一起，並計入工作量；到點提醒，點一下就能入會，支援騰訊會議、飛書、釘釘、Zoom、Teams、Google Meet 等。"
+    ],
+    [
      "在「回顾」里按周、月、季度或年查看完成数、临时插入、顺延次数和按期完成率，一键拷贝 Markdown 工作总结。",
      "In Review, see what you finished, how many interruptions and postponements there were and your on-time rate by week, month, quarter or year, and copy a Markdown work summary in one click.",
      "在「回顧」裡按周、月、季度或年檢視完成數、臨時插入、順延次數和按期完成率，一鍵複製 Markdown 工作總結。"
@@ -2192,6 +2267,65 @@ window.ORBIT_DATA = {
     "平时只留常用的图标，其余一键展开；被盖住的也能从面板里点到。",
     "Keep only what you use day to day, expand the rest with one click, and reach covered icons from the panel.",
     "平時只留常用的圖示，其餘一鍵展開；被蓋住的也能從面板裡點到。"
+   ],
+   "tip": null
+  },
+  {
+   "id": "input",
+   "cat": 0,
+   "key": "",
+   "alt": "",
+   "name": [
+    "键鼠增强",
+    "Input Tools",
+    "鍵鼠增強"
+   ],
+   "what": [
+    "按 App 切换输入法、滚轮与触控板方向分开、防止误按 ⌘Q。",
+    "Switch input sources per app, scroll the mouse wheel the other way, and guard against accidental ⌘Q.",
+    "按 App 切換輸入法、滾輪與觸控板方向分開、防止誤按 ⌘Q。"
+   ],
+   "tagline": [
+    "进终端自动是英文，回微信自动是拼音；手滑按到 ⌘Q，App 也不会一下子没了。",
+    "The right input source in every app, and a slip on ⌘Q no longer closes everything.",
+    "進終端機自動是英文，回微信自動是拼音；手滑按到 ⌘Q，App 也不會一下子沒了。"
+   ],
+   "steps": [
+    [
+     "这个模块默认关闭，先在控制中心里启用它，再打开需要的那一项，三项互不影响。",
+     "This module is off by default. Turn it on in Control Center, then switch on the parts you need. The three are independent.",
+     "這個模組預設關閉，先在控制中心裡啟用它，再開啟需要的那一項，三項互不影響。"
+    ],
+    [
+     "给 App 指定输入法，切到它时自动换好；没指定的可以保持不变，或记住上次用的。",
+     "Choose an input source for an app and it switches when you go there. Other apps can keep the current one or remember the last one used.",
+     "給 App 指定輸入法，切到它時自動換好；沒指定的可以保持不變，或記住上次用的。"
+    ],
+    [
+     "鼠标滚轮可以和触控板用相反的方向。妙控鼠标按触控板处理。",
+     "The mouse wheel can scroll in the opposite direction to the trackpad. Magic Mouse counts as a trackpad.",
+     "滑鼠滾輪可以和觸控板用相反的方向。妙控滑鼠按觸控板處理。"
+    ],
+    [
+     "按住 ⌘Q 一会儿，或连按两次，才会退出 App；可以排除某些 App，或只保护指定的几个。",
+     "Hold ⌘Q for a moment, or press it twice, to quit an app. Exclude some apps, or protect only the ones you pick.",
+     "按住 ⌘Q 一會兒，或連按兩次，才會退出 App；可以排除某些 App，或只保護指定的幾個。"
+    ],
+    [
+     "滚轮和 ⌘Q 两项需要授予「辅助功能」权限。",
+     "The scroll and ⌘Q options need the Accessibility permission.",
+     "滾輪和 ⌘Q 兩項需要授予「輔助使用」權限。"
+    ]
+   ],
+   "before": [
+    "切到终端敲了一串拼音，删掉，换输入法，重来；想按 ⌘W 却按成 ⌘Q，整个浏览器关了。",
+    "You type in Terminal with the wrong input source, delete it, switch and start again. You reach for ⌘W, hit ⌘Q, and the whole browser is gone.",
+    "切到終端機敲了一串拼音，刪掉，換輸入法，重來；想按 ⌘W 卻按成 ⌘Q，整個瀏覽器關了。"
+   ],
+   "after": [
+    "输入法跟着 App 走，误按 ⌘Q 只会看到一句提示。",
+    "The input source follows the app, and a stray ⌘Q only shows a hint.",
+    "輸入法跟著 App 走，誤按 ⌘Q 只會看到一句提示。"
    ],
    "tip": null
   },
@@ -2294,6 +2428,11 @@ window.ORBIT_DATA = {
      "按 ⌃⇧O 框选一块区域，直接识别里面的文字并拷贝。",
      "Press ⌃⇧O, select an area, and the text inside is recognized and copied.",
      "按 ⌃⇧O 框選一塊區域，直接識別裡面的文字並複製。"
+    ],
+    [
+     "一屏放不下，用「滚动长截图」：框选后往下滚，边滚边拼，固定的导航栏只保留一份，也可以让它自动滚动。",
+     "For content longer than the screen, use Scrolling Screenshot: select an area and scroll down while Orbit stitches it together. Fixed bars appear only once, and it can scroll for you.",
+     "一屏放不下，用「滾動長截圖」：框選後往下滾，邊滾邊拼，固定的導航欄只保留一份，也可以讓它自動滾動。"
     ],
     [
      "放大镜可以吸取屏幕上任意位置的颜色。",
@@ -2417,6 +2556,11 @@ window.ORBIT_DATA = {
      "录制中可以从菜单栏图标停止。",
      "Stop from the menu bar icon while recording.",
      "錄製中可以從選單列圖示停止。"
+    ],
+    [
+     "录完点「剪辑」，去掉头尾、删掉中间的停顿，也可以裁切、加速、压缩到指定大小或转成 GIF。默认另存为新文件，原视频不变。",
+     "When you’re done, click Edit to trim the ends and cut out pauses, or crop, speed up, compress to a target size or convert to GIF. It saves a new file and leaves the original as it is.",
+     "錄完點「剪輯」，去掉頭尾、刪掉中間的停頓，也可以裁切、加速、壓縮到指定大小或轉成 GIF。預設另存為新檔案，原影片不變。"
     ],
     [
      "需要授予「屏幕录制」权限；录麦克风时还会请求麦克风权限。",
@@ -2605,6 +2749,65 @@ window.ORBIT_DATA = {
     "最大的目录在图上最显眼，点进去就能继续往下看。",
     "The biggest folders are the most visible on the chart, and a click goes deeper.",
     "最大的目錄在圖上最顯眼，點進去就能繼續往下看。"
+   ],
+   "tip": null
+  },
+  {
+   "id": "awake",
+   "cat": 3,
+   "key": "",
+   "alt": "",
+   "name": [
+    "保持唤醒",
+    "Keep Awake",
+    "保持喚醒"
+   ],
+   "what": [
+    "下载、编译、投屏时，让 Mac 暂时不睡眠。",
+    "Keep your Mac from sleeping during downloads, builds and presentations.",
+    "下載、編譯、投屏時，讓 Mac 暫時不睡眠。"
+   ],
+   "tagline": [
+    "让它醒一会儿，到点自己恢复，不怕忘了关。",
+    "Keep it awake for a while. It goes back to normal on its own, so you can’t forget.",
+    "讓它醒一會兒，到點自己恢復，不怕忘了關。"
+   ],
+   "steps": [
+    [
+     "从菜单栏图标菜单选「保持唤醒」，或在启动器里输入「保持唤醒」，选 15 分钟到 5 小时。",
+     "Choose Keep Awake from the menu bar icon’s menu, or type it in the launcher, and pick anything from 15 minutes to 5 hours.",
+     "從選單列圖示選單選「保持喚醒」，或在啟動器裡輸入「保持喚醒」，選 15 分鐘到 5 小時。"
+    ],
+    [
+     "也可以设成直到某个时刻、直到某个 App 退出，或者一直到你手动关闭。",
+     "It can also last until a certain time, until an app quits, or until you turn it off.",
+     "也可以設成直到某個時刻、直到某個 App 退出，或者一直到你手動關閉。"
+    ],
+    [
+     "开启期间菜单栏会出现一个咖啡杯图标，点它看剩余时间或提前结束。",
+     "A coffee cup appears in the menu bar while it’s on. Click it to see the time left or to stop early.",
+     "開啟期間選單列會出現一個咖啡杯圖示，點它看剩餘時間或提前結束。"
+    ],
+    [
+     "用电池且电量低于 20% 时自动结束，数值可以改。",
+     "On battery it stops automatically below 20%, and you can change that level.",
+     "用電池且電量低於 20% 時自動結束，數值可以改。"
+    ],
+    [
+     "合上笔记本盖子仍然会睡眠，接着电源和外接显示器时除外。",
+     "Closing the lid still puts the Mac to sleep, unless it’s connected to power and an external display.",
+     "合上筆記本蓋子仍然會睡眠，接著電源和外接顯示器時除外。"
+    ]
+   ],
+   "before": [
+    "去系统设置里把睡眠时间改成「永不」，用完常常忘了改回来。",
+    "You set sleep to Never in System Settings, then forget to change it back.",
+    "去系統設定裡把睡眠時間改成「永不」，用完常常忘了改回來。"
+   ],
+   "after": [
+    "选一个时长就行，到点自动恢复。",
+    "Pick a duration, and it goes back to normal by itself.",
+    "選一個時長就行，到點自動恢復。"
    ],
    "tip": null
   },
