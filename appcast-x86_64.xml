@@ -6,6 +6,37 @@
         <description>Orbit 更新</description>
         <language>zh-cn</language>
         <item>
+            <title>Orbit 1.6.0</title>
+            <pubDate>Fri, 01 Jan 2027 05:42:29 GMT</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>新功能</h3>
+<ul>
+<li><strong>对选中内容操作</strong>：在任意 App 里选中文字，或在访达里选中文件，按 ⌥⇧Space，直接翻译、搜索、添加到工作计划、存为片段、转换大小写等。网址、时间戳、算式和 JSON 会自动识别，结果可以直接替换原文</li>
+<li><strong>滚动长截图</strong>：框选区域后向下滚动，边滚边拼。固定的导航栏和工具栏只保留一份，也可以自动滚动到底</li>
+<li><strong>录屏剪辑</strong>：录完点“剪辑”，修剪首尾、删除中间的停顿、裁切画面、变速、静音，导出原画质、指定大小的压缩视频或 GIF。默认另存为新文件，不改动原视频</li>
+<li><strong>按图片里的文字搜索剪贴板</strong>：记得图里写了什么就能搜到，也可以拷贝图中文字。识别全部在本机完成，可以关闭</li>
+<li><strong>依次粘贴</strong>：连续复制几条内容，再按顺序逐条粘贴，适合填表。另有全局的“粘贴为纯文本”。快捷键在剪贴板设置中指定</li>
+<li><strong>记住窗口位置</strong>：插拔外接显示器或唤醒后，窗口自动回到原来的位置；也可以把窗口摆法存成布局，一键摆好。默认关闭，在窗口管理设置中打开</li>
+<li><strong>会议并入工作计划</strong>：显示系统日历中的会议，计入每天的工作量，到点提醒并一键入会。默认关闭，在工作计划设置中打开</li>
+<li><strong>端口与占用排查</strong>：启动器输入 <code>port 3000</code> 查看端口被哪个进程占用；<code>eject</code> 推出磁盘，推不出时列出占用它的 App；<code>who</code> 查看访达选中的文件被谁使用</li>
+<li><strong>新模块“保持唤醒”</strong>：下载、编译、投屏时让 Mac 暂时不睡眠，可定时，也可以等某个 App 退出，电量低时自动结束</li>
+<li><strong>新模块“键鼠增强”</strong>：按 App 自动切换输入法、鼠标滚轮与触控板方向分开、按住 ⌘Q 才退出 App。默认关闭，三项各自独立</li>
+</ul>
+<h3>修复</h3>
+<ul>
+<li>修复点击“磁盘空间不足”“CPU 持续高占用”等通知没有反应的问题</li>
+<li>修复截图“识别文字”在整屏等大图上漏掉大量小字的问题</li>
+<li>修复更新 Orbit 或 macOS 后第一次打开时，“识别文字”用过一次就一直失败、要重新打开才恢复的问题。更新后首次识别需要准备约半分钟</li>
+<li>修复从启动器发起录屏或 GIF 录制时，选完区域后启动器面板又重新出现的问题</li>
+<li>修复在剪贴板面板输入搜索词后立刻按回车，粘贴的是旧结果的问题</li>
+<li>修复工作计划长期没有改动时，7 天后的提醒不会排上的问题</li>
+<li>“弹出所有磁盘”改名为“推出所有磁盘”，失败时会说明原因</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/wangwanjie/Orbit/releases/download/v1.6.0/Orbit_v1.6.0_19_x86_64.dmg" length="10754083" type="application/octet-stream" sparkle:edSignature="GwbUtk91yAdDf8FP83T+V4zoHTJrTKE3Zza6i6Bsr55cqCtIkuEmLf4ouJqCMrmR0XbRFI6Nq44tK3mn79EMCg=="/>
+        </item>
+        <item>
             <title>Orbit 1.5.0</title>
             <pubDate>Tue, 29 Dec 2026 05:46:53 GMT</pubDate>
             <sparkle:version>18</sparkle:version>
