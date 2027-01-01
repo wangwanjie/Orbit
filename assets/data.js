@@ -151,6 +151,16 @@ window.ORBIT_DATA = {
    "Web searches, translation and similar launcher tools contact the corresponding site or service only when you use them. Send Feedback (from version 1.2.0) opens a GitHub page where you write and submit the report yourself.",
    "啟動器的網頁搜尋、翻譯等工具只在你使用時訪問對應的網站或服務；「傳送反饋」（1.2.0 起）會開啟 GitHub 的反饋頁面，內容由你自己填寫和提交。"
   ],
+  "privStoreH": [
+   "Mac App Store 版本",
+   "The Mac App Store version",
+   "Mac App Store 版本"
+  ],
+  "privStoreP": [
+   "从 Mac App Store 安装的 Orbit 不含自动更新、在线修复与翻译，自身不发起任何网络连接；更新由 App Store 提供。它运行在系统沙盒里，数据保存在 ~/Library/Containers/cn.vanjay.Orbit.mas 下，只能访问“下载”文件夹和你亲自选择的文件夹。它不监听键盘；“辅助功能”权限只用来替你按下粘贴、拷贝或滚动。我们不从这个版本收集任何数据。",
+   "Orbit from the Mac App Store has no built-in updater, online fixes or translation, and makes no network connections itself; updates come from the App Store. It runs in the macOS sandbox, keeps its data under ~/Library/Containers/cn.vanjay.Orbit.mas, and can reach only your Downloads folder and the folders you choose. It does not monitor the keyboard; the Accessibility permission is used only to paste, copy or scroll for you. We collect no data from this version.",
+   "從 Mac App Store 安裝的 Orbit 不含自動更新、線上修復與翻譯，自身不發起任何網路連線；更新由 App Store 提供。它執行在系統沙盒裡，資料儲存在 ~/Library/Containers/cn.vanjay.Orbit.mas 下，只能訪問「下載」資料夾和你親自選擇的資料夾。它不監聽鍵盤；「輔助使用」權限只用來替你按下貼上、複製或滾動。我們不從這個版本收集任何資料。"
+  ],
   "privDiagH": [
    "诊断包",
    "Diagnostics",
